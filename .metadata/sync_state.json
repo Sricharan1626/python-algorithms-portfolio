@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T19:15:03.348Z",
+  "updatedAt": "2026-12-10T19:16:05.591Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -106,6 +106,41 @@
           "codeHash": "ef7e73e8e42321e28a78107e5b1b9270d5b69ca621ca4860221006287d5dfc3f",
           "notes": "",
           "syncedAt": "2026-12-10T19:15:03.348Z"
+        }
+      ]
+    },
+    "hackerrank:py-introduction:py-if-else": {
+      "key": "hackerrank:py-introduction:py-if-else",
+      "platform": "hackerrank",
+      "id": "",
+      "paddedId": "",
+      "slug": "py-if-else",
+      "title": "Python If-Else",
+      "difficulty": "Easy",
+      "track": "Introduction",
+      "trackSlug": "py-introduction",
+      "topics": [
+        "Introduction"
+      ],
+      "url": "https://www.hackerrank.com/challenges/py-if-else/problem",
+      "folderPath": "hackerrank/py-introduction/py-if-else",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_approach_1.py",
+          "approach": "Approach 1",
+          "timeComplexity": "",
+          "spaceComplexity": "",
+          "runtime": "",
+          "runtimePercentile": null,
+          "memory": "",
+          "memoryPercentile": null,
+          "score": "10.0",
+          "testCases": "8/8",
+          "submissionId": "488489872",
+          "codeHash": "0be179e034b602dcf1ebaa30aa6057483851c9598c0f44568d8b956479249995",
+          "notes": "",
+          "syncedAt": "2026-12-10T19:16:05.591Z"
         }
       ]
     }
