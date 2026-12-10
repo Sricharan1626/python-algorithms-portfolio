@@ -1,5 +1,42 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T14:39:03.111Z",
-  "problems": {}
+  "updatedAt": "2026-12-10T14:48:06.974Z",
+  "problems": {
+    "leetcode:running-sum-of-1d-array": {
+      "key": "leetcode:running-sum-of-1d-array",
+      "platform": "leetcode",
+      "id": "1480",
+      "paddedId": "1480",
+      "slug": "running-sum-of-1d-array",
+      "title": "Running Sum of 1d Array",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "folderPath": "leetcode/easy/1480-running-sum-of-1d-array",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_brute_force.py",
+          "approach": "Brute Force",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "7 ms",
+          "runtimePercentile": 5.798099999999997,
+          "memory": "12.5 MB",
+          "memoryPercentile": 28.686899999999984,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214018947",
+          "codeHash": "e54011e70b55c8433f38752f37b13f10b2b758f41518a2587fcf8b9f83c94915",
+          "notes": "",
+          "syncedAt": "2026-12-10T14:48:06.974Z"
+        }
+      ]
+    }
+  }
 }

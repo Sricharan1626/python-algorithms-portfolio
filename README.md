@@ -1,6 +1,6 @@
 # Python Algorithms & Problem Solving Portfolio
 
-![Problems Solved: 0](https://img.shields.io/badge/Problems%20Solved-0-10b981?style=flat-square) ![Python Solutions: 0](https://img.shields.io/badge/Python%20Solutions-0-3776ab?style=flat-square) ![LeetCode: 0](https://img.shields.io/badge/LeetCode-0-ffa116?style=flat-square) ![HackerRank: 0](https://img.shields.io/badge/HackerRank-0-00ea64?style=flat-square) ![Last Synced: 2026-12-10](https://img.shields.io/badge/Last%20Synced-2026--12--10-6366f1?style=flat-square)
+![Problems Solved: 1](https://img.shields.io/badge/Problems%20Solved-1-10b981?style=flat-square) ![Python Solutions: 1](https://img.shields.io/badge/Python%20Solutions-1-3776ab?style=flat-square) ![LeetCode: 1](https://img.shields.io/badge/LeetCode-1-ffa116?style=flat-square) ![HackerRank: 0](https://img.shields.io/badge/HackerRank-0-00ea64?style=flat-square) ![Last Synced: 2026-12-10](https://img.shields.io/badge/Last%20Synced-2026--12--10-6366f1?style=flat-square)
 
 Structured collection of **Python 3** solutions across **LeetCode** and **HackerRank**, organized by platform, difficulty, and track — including multi-approach comparisons, time/space complexity analysis, and problem-solving intuition.
 
@@ -8,15 +8,30 @@ Structured collection of **Python 3** solutions across **LeetCode** and **Hacker
 
 | Category | Solved | Share | Link |
 | :--- | :---: | :--- | :--- |
-| **LeetCode** | 0 | `░░░░░░░░░░░░░░░░░░` 0% | [Browse LeetCode](./leetcode/README.md) |
-| **HackerRank** | 0 | `░░░░░░░░░░░░░░░░░░` 0% | [Browse HackerRank](./hackerrank/README.md) |
-| **Easy** | 0 | `░░░░░░░░░░░░░░░░░░` 0% | — |
-| **Medium** | 0 | `░░░░░░░░░░░░░░░░░░` 0% | — |
-| **Hard** | 0 | `░░░░░░░░░░░░░░░░░░` 0% | — |
+| **LeetCode** | 1 | `██████████████████` **100%** | [Browse LeetCode](./leetcode/README.md) |
+| **HackerRank** | 0 | `░░░░░░░░░░░░░░░░░░` **0%** | [Browse HackerRank](./hackerrank/README.md) |
+| **Easy** | 1 | `██████████████████` **100%** | — |
+| **Medium** | 0 | `░░░░░░░░░░░░░░░░░░` **0%** | — |
+| **Hard** | 0 | `░░░░░░░░░░░░░░░░░░` **0%** | — |
+
+## Topic & Track Coverage
+
+| Topic / Track | Problems | Easy | Medium | Hard |
+| :--- | :---: | :---: | :---: | :---: |
+| `Array` | **1** | 1 | 0 | 0 |
+| `Prefix Sum` | **1** | 1 | 0 | 0 |
+
+## Recent Activity
+
+| Date | Platform | Problem | Difficulty | Approach | Complexity | Solution |
+| :---: | :---: | :--- | :---: | :--- | :---: | :--- |
+| 2026-12-10 | LeetCode | [1480. Running Sum of 1d Array](./leetcode/easy/1480-running-sum-of-1d-array/) | Easy | Brute Force | `O(n)` / `O(1)` | [`01_brute_force.py`](./leetcode/easy/1480-running-sum-of-1d-array/01_brute_force.py) |
 
 ## Master Problem Index
 
-_Sync your first Python solution from LeetCode or HackerRank to populate this portfolio._
+| Platform | Problem | Difficulty | Topics / Track | Approaches | Complexity | Latest Code |
+| :---: | :--- | :---: | :--- | :---: | :---: | :--- |
+| LeetCode | [1480. Running Sum of 1d Array](./leetcode/easy/1480-running-sum-of-1d-array/) | Easy | `Array` `Prefix Sum` | 1 | `O(n)` / `O(1)` | [`01_brute_force.py`](./leetcode/easy/1480-running-sum-of-1d-array/01_brute_force.py) |
 
 ---
 
