@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T14:48:06.974Z",
+  "updatedAt": "2026-12-10T15:00:19.962Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -35,6 +35,42 @@
           "codeHash": "e54011e70b55c8433f38752f37b13f10b2b758f41518a2587fcf8b9f83c94915",
           "notes": "",
           "syncedAt": "2026-12-10T14:48:06.974Z"
+        }
+      ]
+    },
+    "leetcode:richest-customer-wealth": {
+      "key": "leetcode:richest-customer-wealth",
+      "platform": "leetcode",
+      "id": "1672",
+      "paddedId": "1672",
+      "slug": "richest-customer-wealth",
+      "title": "Richest Customer Wealth",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/richest-customer-wealth/",
+      "folderPath": "leetcode/easy/1672-richest-customer-wealth",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_ietrations.py",
+          "approach": "Ietrations",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "0 ms",
+          "runtimePercentile": 100,
+          "memory": "11.4 MB",
+          "memoryPercentile": 100,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214047370",
+          "codeHash": "d6e8b4d4fbe2b144094de8a65bb5945a97e02ff4a7022a94e1e01c31f148844b",
+          "notes": "",
+          "syncedAt": "2026-12-10T15:00:19.962Z"
         }
       ]
     }
