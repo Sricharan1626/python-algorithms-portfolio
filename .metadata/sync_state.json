@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T10:32:25.785Z",
+  "updatedAt": "2026-12-11T13:02:04.863Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -412,6 +412,46 @@
           "codeHash": "eab50596678e24302f004267daa9897d518d6b0220b22d012ada0796c331cb15",
           "notes": "",
           "syncedAt": "2026-12-11T10:32:25.785Z"
+        }
+      ]
+    },
+    "leetcode:majority-element": {
+      "key": "leetcode:majority-element",
+      "platform": "leetcode",
+      "id": "169",
+      "paddedId": "0169",
+      "slug": "majority-element",
+      "title": "Majority Element",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Counting",
+        "Boyer–Moore Majority Vote Algorithm"
+      ],
+      "url": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "leetcode/easy/0169-majority-element",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_hash_map.py",
+          "approach": "Hash Map",
+          "timeComplexity": "O(1)",
+          "spaceComplexity": "O(1)",
+          "runtime": "4 ms",
+          "runtimePercentile": 99.2018,
+          "memory": "13.1 MB",
+          "memoryPercentile": 98.1676,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214739504",
+          "codeHash": "aaa0260a815ab5267074021a3651389332bdb33f4bf8cc3f771fa294ee5d4c41",
+          "notes": "",
+          "syncedAt": "2026-12-11T13:02:04.863Z"
         }
       ]
     }
