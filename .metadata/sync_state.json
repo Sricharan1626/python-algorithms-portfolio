@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T06:59:47.409Z",
+  "updatedAt": "2026-12-11T07:14:17.241Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -340,6 +340,42 @@
           "codeHash": "f5d51ce29169ef43aaa42b2d39cd17ff3613aa33bf28638371295b97998db29e",
           "notes": "",
           "syncedAt": "2026-12-11T06:59:47.409Z"
+        }
+      ]
+    },
+    "leetcode:best-time-to-buy-and-sell-stock": {
+      "key": "leetcode:best-time-to-buy-and-sell-stock",
+      "platform": "leetcode",
+      "id": "121",
+      "paddedId": "0121",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "title": "Best Time to Buy and Sell Stock",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+      "folderPath": "leetcode/easy/0121-best-time-to-buy-and-sell-stock",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_approach_1.py",
+          "approach": "Approach 1",
+          "timeComplexity": "",
+          "spaceComplexity": "",
+          "runtime": "32 ms",
+          "runtimePercentile": 88.23680000000007,
+          "memory": "19.1 MB",
+          "memoryPercentile": 39.371200000000016,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214526425",
+          "codeHash": "499b26e1af8c90562ac27ae3a1335052df533e0e29e3501f401e3d48dd7288ea",
+          "notes": "",
+          "syncedAt": "2026-12-11T07:14:17.241Z"
         }
       ]
     }
