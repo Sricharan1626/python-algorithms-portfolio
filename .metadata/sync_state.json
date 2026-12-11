@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T06:38:57.958Z",
+  "updatedAt": "2026-12-11T06:59:47.409Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -303,6 +303,43 @@
           "codeHash": "fe2d10ae2014e9edbe80c69c39d2fb731b86c352786a700707fa89286318360f",
           "notes": "",
           "syncedAt": "2026-12-11T06:38:57.958Z"
+        }
+      ]
+    },
+    "leetcode:valid-anagram": {
+      "key": "leetcode:valid-anagram",
+      "platform": "leetcode",
+      "id": "242",
+      "paddedId": "0242",
+      "slug": "valid-anagram",
+      "title": "Valid Anagram",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "leetcode/easy/0242-valid-anagram",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_approach_1.py",
+          "approach": "Approach 1",
+          "timeComplexity": "",
+          "spaceComplexity": "",
+          "runtime": "27 ms",
+          "runtimePercentile": 18.76210000000001,
+          "memory": "13.2 MB",
+          "memoryPercentile": 33.85890000000003,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214516163",
+          "codeHash": "f5d51ce29169ef43aaa42b2d39cd17ff3613aa33bf28638371295b97998db29e",
+          "notes": "",
+          "syncedAt": "2026-12-11T06:59:47.409Z"
         }
       ]
     }
