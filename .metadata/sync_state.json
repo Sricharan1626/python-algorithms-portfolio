@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T13:53:45.792Z",
+  "updatedAt": "2026-12-11T14:06:11.850Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -579,6 +579,41 @@
           "codeHash": "877b237a693166dfca38b8ccb14189072c6eefe3177516a1f892754951d756c8",
           "notes": "",
           "syncedAt": "2026-12-11T13:53:45.792Z"
+        }
+      ]
+    },
+    "leetcode:max-consecutive-ones": {
+      "key": "leetcode:max-consecutive-ones",
+      "platform": "leetcode",
+      "id": "485",
+      "paddedId": "0485",
+      "slug": "max-consecutive-ones",
+      "title": "Max Consecutive Ones",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array"
+      ],
+      "url": "https://leetcode.com/problems/max-consecutive-ones/",
+      "folderPath": "leetcode/easy/0485-max-consecutive-ones",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_array.py",
+          "approach": "array",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "32 ms",
+          "runtimePercentile": 46.863500000000016,
+          "memory": "13.2 MB",
+          "memoryPercentile": 92.8926,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214776917",
+          "codeHash": "9d368f8c444bde3012e4f162d181d46f548a1a2b5570d339c2c06a4f7b80ef72",
+          "notes": "",
+          "syncedAt": "2026-12-11T14:06:11.850Z"
         }
       ]
     }
