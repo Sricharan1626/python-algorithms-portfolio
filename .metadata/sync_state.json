@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T06:24:35.065Z",
+  "updatedAt": "2026-12-11T06:31:10.425Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -213,6 +213,42 @@
           "codeHash": "270ffabbe711e89b478d0593b9e97ab933a2103e83825e9527b11d03b68f810d",
           "notes": "",
           "syncedAt": "2026-12-11T06:24:35.065Z"
+        }
+      ]
+    },
+    "leetcode:concatenation-of-array": {
+      "key": "leetcode:concatenation-of-array",
+      "platform": "leetcode",
+      "id": "1929",
+      "paddedId": "1929",
+      "slug": "concatenation-of-array",
+      "title": "Concatenation of Array",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "leetcode/easy/1929-concatenation-of-array",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_concat_of_array.py",
+          "approach": "Concat of array",
+          "timeComplexity": "O(1)",
+          "spaceComplexity": "O(1)",
+          "runtime": "0 ms",
+          "runtimePercentile": 100,
+          "memory": "12.4 MB",
+          "memoryPercentile": 91.5765,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214493007",
+          "codeHash": "44c328a1c16fe3dbc6c54dc95441e8a524189579ad6b0789ac0a9c9ca894ea8e",
+          "notes": "",
+          "syncedAt": "2026-12-11T06:31:10.425Z"
         }
       ]
     }
