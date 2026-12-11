@@ -10,4 +10,4 @@
 | :---: | :--- | :---: | :--- | :---: | :---: | :--- |
 | 1480 | [Running Sum of 1d Array](./easy/1480-running-sum-of-1d-array/) | Easy | `Array` `Prefix Sum` | 1 | `O(n)` / `O(1)` | [`01_brute_force.py`](./easy/1480-running-sum-of-1d-array/01_brute_force.py) |
 | 1672 | [Richest Customer Wealth](./easy/1672-richest-customer-wealth/) | Easy | `Array` `Matrix` | 1 | `O(n)` / `O(1)` | [`01_ietrations.py`](./easy/1672-richest-customer-wealth/01_ietrations.py) |
-| 2295 | [Replace Elements in an Array](./medium/2295-replace-elements-in-an-array/) | Medium | `Array` `Hash Table` `Simulation` | 1 | — | [`01_approach_1.py`](./medium/2295-replace-elements-in-an-array/01_approach_1.py) |
+| 2295 | [Replace Elements in an Array](./medium/2295-replace-elements-in-an-array/) | Medium | `Array` `Hash Table` `Simulation` | 1 | `O(n)` / `O(1)` | [`01_approach_1.py`](./medium/2295-replace-elements-in-an-array/01_approach_1.py) |

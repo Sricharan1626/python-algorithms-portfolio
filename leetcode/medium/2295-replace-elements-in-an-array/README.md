@@ -9,7 +9,7 @@
 
 | # | Approach | Time | Space | Runtime | Memory | Code |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | **Approach 1** | — | — | 89 ms (36.4%) | 62.6 MB (22.7%) | [`01_approach_1.py`](./01_approach_1.py) |
+| 1 | **Ietrations** | `O(n)` | `O(1)` | 89 ms (36.4%) | 62.6 MB (22.7%) | [`01_approach_1.py`](./01_approach_1.py) |
 
 ## Problem Statement
 

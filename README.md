@@ -29,7 +29,7 @@ Structured collection of **Python 3** solutions across **LeetCode** and **Hacker
 
 | Date | Platform | Problem | Difficulty | Approach | Complexity | Solution |
 | :---: | :---: | :--- | :---: | :--- | :---: | :--- |
-| 2026-12-11 | LeetCode | [2295. Replace Elements in an Array](./leetcode/medium/2295-replace-elements-in-an-array/) | Medium | Approach 1 | — | [`01_approach_1.py`](./leetcode/medium/2295-replace-elements-in-an-array/01_approach_1.py) |
+| 2026-12-11 | LeetCode | [2295. Replace Elements in an Array](./leetcode/medium/2295-replace-elements-in-an-array/) | Medium | Ietrations | `O(n)` / `O(1)` | [`01_approach_1.py`](./leetcode/medium/2295-replace-elements-in-an-array/01_approach_1.py) |
 | 2026-12-11 | HackerRank | [Arithmetic Operators](./hackerrank/py-introduction/python-arithmetic-operators/) | Easy | Approach 1 | — | [`01_approach_1.py`](./hackerrank/py-introduction/python-arithmetic-operators/01_approach_1.py) |
 | 2026-12-10 | HackerRank | [Python If-Else](./hackerrank/py-introduction/py-if-else/) | Easy | Approach 1 | — | [`01_approach_1.py`](./hackerrank/py-introduction/py-if-else/01_approach_1.py) |
 | 2026-12-10 | HackerRank | [Say "Hello, World!" With Python](./hackerrank/py-introduction/py-hello-world/) | Easy | Approach 1 | — | [`01_approach_1.py`](./hackerrank/py-introduction/py-hello-world/01_approach_1.py) |
@@ -45,7 +45,7 @@ Structured collection of **Python 3** solutions across **LeetCode** and **Hacker
 | HackerRank | [Say "Hello, World!" With Python](./hackerrank/py-introduction/py-hello-world/) | Easy | `Introduction` | 1 | — | [`01_approach_1.py`](./hackerrank/py-introduction/py-hello-world/01_approach_1.py) |
 | LeetCode | [1480. Running Sum of 1d Array](./leetcode/easy/1480-running-sum-of-1d-array/) | Easy | `Array` `Prefix Sum` | 1 | `O(n)` / `O(1)` | [`01_brute_force.py`](./leetcode/easy/1480-running-sum-of-1d-array/01_brute_force.py) |
 | LeetCode | [1672. Richest Customer Wealth](./leetcode/easy/1672-richest-customer-wealth/) | Easy | `Array` `Matrix` | 1 | `O(n)` / `O(1)` | [`01_ietrations.py`](./leetcode/easy/1672-richest-customer-wealth/01_ietrations.py) |
-| LeetCode | [2295. Replace Elements in an Array](./leetcode/medium/2295-replace-elements-in-an-array/) | Medium | `Array` `Hash Table` `Simulation` | 1 | — | [`01_approach_1.py`](./leetcode/medium/2295-replace-elements-in-an-array/01_approach_1.py) |
+| LeetCode | [2295. Replace Elements in an Array](./leetcode/medium/2295-replace-elements-in-an-array/) | Medium | `Array` `Hash Table` `Simulation` | 1 | `O(n)` / `O(1)` | [`01_approach_1.py`](./leetcode/medium/2295-replace-elements-in-an-array/01_approach_1.py) |
 
 ---
 
