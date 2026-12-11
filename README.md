@@ -1,6 +1,6 @@
 # Python Algorithms & Problem Solving Portfolio
 
-![Problems Solved: 7](https://img.shields.io/badge/Problems%20Solved-7-10b981?style=flat-square) ![Python Solutions: 7](https://img.shields.io/badge/Python%20Solutions-7-3776ab?style=flat-square) ![LeetCode: 4](https://img.shields.io/badge/LeetCode-4-ffa116?style=flat-square) ![HackerRank: 3](https://img.shields.io/badge/HackerRank-3-00ea64?style=flat-square) ![Last Synced: 2026-12-11](https://img.shields.io/badge/Last%20Synced-2026--12--11-6366f1?style=flat-square)
+![Problems Solved: 8](https://img.shields.io/badge/Problems%20Solved-8-10b981?style=flat-square) ![Python Solutions: 8](https://img.shields.io/badge/Python%20Solutions-8-3776ab?style=flat-square) ![LeetCode: 5](https://img.shields.io/badge/LeetCode-5-ffa116?style=flat-square) ![HackerRank: 3](https://img.shields.io/badge/HackerRank-3-00ea64?style=flat-square) ![Last Synced: 2026-12-11](https://img.shields.io/badge/Last%20Synced-2026--12--11-6366f1?style=flat-square)
 
 Structured collection of **Python 3** solutions across **LeetCode** and **HackerRank**, organized by platform, difficulty, and track — including multi-approach comparisons, time/space complexity analysis, and problem-solving intuition.
 
@@ -8,27 +8,29 @@ Structured collection of **Python 3** solutions across **LeetCode** and **Hacker
 
 | Category | Solved | Share | Link |
 | :--- | :---: | :--- | :--- |
-| **LeetCode** | 4 | `██████████░░░░░░░░` **57%** | [Browse LeetCode](./leetcode/README.md) |
-| **HackerRank** | 3 | `████████░░░░░░░░░░` **43%** | [Browse HackerRank](./hackerrank/README.md) |
-| **Easy** | 6 | `███████████████░░░` **86%** | — |
-| **Medium** | 1 | `███░░░░░░░░░░░░░░░` **14%** | — |
+| **LeetCode** | 5 | `███████████░░░░░░░` **63%** | [Browse LeetCode](./leetcode/README.md) |
+| **HackerRank** | 3 | `███████░░░░░░░░░░░` **38%** | [Browse HackerRank](./hackerrank/README.md) |
+| **Easy** | 7 | `████████████████░░` **88%** | — |
+| **Medium** | 1 | `██░░░░░░░░░░░░░░░░` **13%** | — |
 | **Hard** | 0 | `░░░░░░░░░░░░░░░░░░` **0%** | — |
 
 ## Topic & Track Coverage
 
 | Topic / Track | Problems | Easy | Medium | Hard |
 | :--- | :---: | :---: | :---: | :---: |
-| `Array` | **4** | 3 | 1 | 0 |
+| `Array` | **5** | 4 | 1 | 0 |
 | `Introduction` | **3** | 3 | 0 | 0 |
+| `Hash Table` | **2** | 1 | 1 | 0 |
 | `Simulation` | **2** | 1 | 1 | 0 |
-| `Hash Table` | **1** | 0 | 1 | 0 |
 | `Matrix` | **1** | 1 | 0 | 0 |
 | `Prefix Sum` | **1** | 1 | 0 | 0 |
+| `Sorting` | **1** | 1 | 0 | 0 |
 
 ## Recent Activity
 
 | Date | Platform | Problem | Difficulty | Approach | Complexity | Solution |
 | :---: | :---: | :--- | :---: | :--- | :---: | :--- |
+| 2026-12-11 | LeetCode | [217. Contains Duplicate](./leetcode/easy/0217-contains-duplicate/) | Easy | Approach 1 | `O(1)` / `O(1)` | [`01_approach_1.py`](./leetcode/easy/0217-contains-duplicate/01_approach_1.py) |
 | 2026-12-11 | LeetCode | [1929. Concatenation of Array](./leetcode/easy/1929-concatenation-of-array/) | Easy | Concat of array | `O(1)` / `O(1)` | [`01_concat_of_array.py`](./leetcode/easy/1929-concatenation-of-array/01_concat_of_array.py) |
 | 2026-12-11 | LeetCode | [2295. Replace Elements in an Array](./leetcode/medium/2295-replace-elements-in-an-array/) | Medium | Ietrations | `O(n)` / `O(1)` | [`01_approach_1.py`](./leetcode/medium/2295-replace-elements-in-an-array/01_approach_1.py) |
 | 2026-12-11 | HackerRank | [Arithmetic Operators](./hackerrank/py-introduction/python-arithmetic-operators/) | Easy | Approach 1 | — | [`01_approach_1.py`](./hackerrank/py-introduction/python-arithmetic-operators/01_approach_1.py) |
@@ -44,6 +46,7 @@ Structured collection of **Python 3** solutions across **LeetCode** and **Hacker
 | HackerRank | [Arithmetic Operators](./hackerrank/py-introduction/python-arithmetic-operators/) | Easy | `Introduction` | 1 | — | [`01_approach_1.py`](./hackerrank/py-introduction/python-arithmetic-operators/01_approach_1.py) |
 | HackerRank | [Python If-Else](./hackerrank/py-introduction/py-if-else/) | Easy | `Introduction` | 1 | — | [`01_approach_1.py`](./hackerrank/py-introduction/py-if-else/01_approach_1.py) |
 | HackerRank | [Say "Hello, World!" With Python](./hackerrank/py-introduction/py-hello-world/) | Easy | `Introduction` | 1 | — | [`01_approach_1.py`](./hackerrank/py-introduction/py-hello-world/01_approach_1.py) |
+| LeetCode | [217. Contains Duplicate](./leetcode/easy/0217-contains-duplicate/) | Easy | `Array` `Hash Table` `Sorting` | 1 | `O(1)` / `O(1)` | [`01_approach_1.py`](./leetcode/easy/0217-contains-duplicate/01_approach_1.py) |
 | LeetCode | [1480. Running Sum of 1d Array](./leetcode/easy/1480-running-sum-of-1d-array/) | Easy | `Array` `Prefix Sum` | 1 | `O(n)` / `O(1)` | [`01_brute_force.py`](./leetcode/easy/1480-running-sum-of-1d-array/01_brute_force.py) |
 | LeetCode | [1672. Richest Customer Wealth](./leetcode/easy/1672-richest-customer-wealth/) | Easy | `Array` `Matrix` | 1 | `O(n)` / `O(1)` | [`01_ietrations.py`](./leetcode/easy/1672-richest-customer-wealth/01_ietrations.py) |
 | LeetCode | [1929. Concatenation of Array](./leetcode/easy/1929-concatenation-of-array/) | Easy | `Array` `Simulation` | 1 | `O(1)` / `O(1)` | [`01_concat_of_array.py`](./leetcode/easy/1929-concatenation-of-array/01_concat_of_array.py) |

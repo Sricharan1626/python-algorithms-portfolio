@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T06:31:10.425Z",
+  "updatedAt": "2026-12-11T06:36:48.855Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -249,6 +249,43 @@
           "codeHash": "44c328a1c16fe3dbc6c54dc95441e8a524189579ad6b0789ac0a9c9ca894ea8e",
           "notes": "",
           "syncedAt": "2026-12-11T06:31:10.425Z"
+        }
+      ]
+    },
+    "leetcode:contains-duplicate": {
+      "key": "leetcode:contains-duplicate",
+      "platform": "leetcode",
+      "id": "217",
+      "paddedId": "0217",
+      "slug": "contains-duplicate",
+      "title": "Contains Duplicate",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "leetcode/easy/0217-contains-duplicate",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_approach_1.py",
+          "approach": "Approach 1",
+          "timeComplexity": "O(1)",
+          "spaceComplexity": "O(1)",
+          "runtime": "21 ms",
+          "runtimePercentile": 89.16490000000003,
+          "memory": "25.8 MB",
+          "memoryPercentile": 65.42670000000001,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214496982",
+          "codeHash": "fe2d10ae2014e9edbe80c69c39d2fb731b86c352786a700707fa89286318360f",
+          "notes": "",
+          "syncedAt": "2026-12-11T06:36:48.855Z"
         }
       ]
     }
