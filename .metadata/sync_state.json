@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T07:14:17.241Z",
+  "updatedAt": "2026-12-11T10:32:25.785Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -376,6 +376,42 @@
           "codeHash": "499b26e1af8c90562ac27ae3a1335052df533e0e29e3501f401e3d48dd7288ea",
           "notes": "",
           "syncedAt": "2026-12-11T07:14:17.241Z"
+        }
+      ]
+    },
+    "leetcode:valid-palindrome": {
+      "key": "leetcode:valid-palindrome",
+      "platform": "leetcode",
+      "id": "125",
+      "paddedId": "0125",
+      "slug": "valid-palindrome",
+      "title": "Valid Palindrome",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/valid-palindrome/",
+      "folderPath": "leetcode/easy/0125-valid-palindrome",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_approach_1.py",
+          "approach": "Approach 1",
+          "timeComplexity": "",
+          "spaceComplexity": "",
+          "runtime": "11 ms",
+          "runtimePercentile": 94.2553,
+          "memory": "13.9 MB",
+          "memoryPercentile": 27.381699999999995,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214660727",
+          "codeHash": "eab50596678e24302f004267daa9897d518d6b0220b22d012ada0796c331cb15",
+          "notes": "",
+          "syncedAt": "2026-12-11T10:32:25.785Z"
         }
       ]
     }
