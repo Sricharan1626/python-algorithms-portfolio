@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T13:02:04.863Z",
+  "updatedAt": "2026-12-11T13:14:03.409Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -452,6 +452,42 @@
           "codeHash": "aaa0260a815ab5267074021a3651389332bdb33f4bf8cc3f771fa294ee5d4c41",
           "notes": "",
           "syncedAt": "2026-12-11T13:02:04.863Z"
+        }
+      ]
+    },
+    "leetcode:single-number": {
+      "key": "leetcode:single-number",
+      "platform": "leetcode",
+      "id": "136",
+      "paddedId": "0136",
+      "slug": "single-number",
+      "title": "Single Number",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "url": "https://leetcode.com/problems/single-number/",
+      "folderPath": "leetcode/easy/0136-single-number",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_hash_map.py",
+          "approach": "Hash Map",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "10 ms",
+          "runtimePercentile": 33.13009999999999,
+          "memory": "13.5 MB",
+          "memoryPercentile": 94.5419,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214746046",
+          "codeHash": "ee81d5912527918b376394b2dc428b0edbe17aa2d0377d0ac2bd35127a78b1b8",
+          "notes": "",
+          "syncedAt": "2026-12-11T13:14:03.409Z"
         }
       ]
     }
