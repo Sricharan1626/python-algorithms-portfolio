@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T14:06:11.850Z",
+  "updatedAt": "2026-12-11T14:43:56.871Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -614,6 +614,42 @@
           "codeHash": "9d368f8c444bde3012e4f162d181d46f548a1a2b5570d339c2c06a4f7b80ef72",
           "notes": "",
           "syncedAt": "2026-12-11T14:06:11.850Z"
+        }
+      ]
+    },
+    "leetcode:reverse-string": {
+      "key": "leetcode:reverse-string",
+      "platform": "leetcode",
+      "id": "344",
+      "paddedId": "0344",
+      "slug": "reverse-string",
+      "title": "Reverse String",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "leetcode/easy/0344-reverse-string",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_two_pointers.py",
+          "approach": "Two Pointers",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "0 ms",
+          "runtimePercentile": 100,
+          "memory": "19.5 MB",
+          "memoryPercentile": 93.5777,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214803704",
+          "codeHash": "175dc7b832f42834f6644c33de3199570517d3843e94ee81ae928ddbfa8875d0",
+          "notes": "",
+          "syncedAt": "2026-12-11T14:43:56.871Z"
         }
       ]
     }
