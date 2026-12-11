@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T13:18:59.300Z",
+  "updatedAt": "2026-12-11T13:19:59.453Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -527,6 +527,23 @@
           "codeHash": "d940c558229e6f7f1c5bf62bd30fc06a02d84ac539bfe1f3ef06f154f0f7460b",
           "notes": "",
           "syncedAt": "2026-12-11T13:18:59.300Z"
+        },
+        {
+          "index": 2,
+          "fileName": "02_hash_map.py",
+          "approach": "Hash Map",
+          "timeComplexity": "O(1)",
+          "spaceComplexity": "O(1)",
+          "runtime": "0 ms",
+          "runtimePercentile": 100,
+          "memory": "12.3 MB",
+          "memoryPercentile": 60.9176,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214751542",
+          "codeHash": "5214d9c4764adb5b66edc7dbb01eb0d1b0ee3f9b965699840c89017006f892ad",
+          "notes": "",
+          "syncedAt": "2026-12-11T13:19:59.453Z"
         }
       ]
     }
