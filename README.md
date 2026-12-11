@@ -30,7 +30,7 @@ Structured collection of **Python 3** solutions across **LeetCode** and **Hacker
 
 | Date | Platform | Problem | Difficulty | Approach | Complexity | Solution |
 | :---: | :---: | :--- | :---: | :--- | :---: | :--- |
-| 2026-12-11 | LeetCode | [217. Contains Duplicate](./leetcode/easy/0217-contains-duplicate/) | Easy | Approach 1 | `O(1)` / `O(1)` | [`01_approach_1.py`](./leetcode/easy/0217-contains-duplicate/01_approach_1.py) |
+| 2026-12-11 | LeetCode | [217. Contains Duplicate](./leetcode/easy/0217-contains-duplicate/) | Easy | Union Find | `O(1)` / `O(1)` | [`01_approach_1.py`](./leetcode/easy/0217-contains-duplicate/01_approach_1.py) |
 | 2026-12-11 | LeetCode | [1929. Concatenation of Array](./leetcode/easy/1929-concatenation-of-array/) | Easy | Concat of array | `O(1)` / `O(1)` | [`01_concat_of_array.py`](./leetcode/easy/1929-concatenation-of-array/01_concat_of_array.py) |
 | 2026-12-11 | LeetCode | [2295. Replace Elements in an Array](./leetcode/medium/2295-replace-elements-in-an-array/) | Medium | Ietrations | `O(n)` / `O(1)` | [`01_approach_1.py`](./leetcode/medium/2295-replace-elements-in-an-array/01_approach_1.py) |
 | 2026-12-11 | HackerRank | [Arithmetic Operators](./hackerrank/py-introduction/python-arithmetic-operators/) | Easy | Approach 1 | — | [`01_approach_1.py`](./hackerrank/py-introduction/python-arithmetic-operators/01_approach_1.py) |

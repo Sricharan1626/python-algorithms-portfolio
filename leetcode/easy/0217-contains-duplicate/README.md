@@ -9,7 +9,7 @@
 
 | # | Approach | Time | Space | Runtime | Memory | Code |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | **Approach 1** | `O(1)` | `O(1)` | 21 ms (89.2%) | 25.8 MB (65.4%) | [`01_approach_1.py`](./01_approach_1.py) |
+| 1 | **Union Find** | `O(1)` | `O(1)` | 23 ms (80.0%) | 25.6 MB (91.6%) | [`01_approach_1.py`](./01_approach_1.py) |
 
 ## Problem Statement
 
