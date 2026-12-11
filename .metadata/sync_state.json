@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T19:16:05.591Z",
+  "updatedAt": "2026-12-11T06:05:32.491Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -141,6 +141,41 @@
           "codeHash": "0be179e034b602dcf1ebaa30aa6057483851c9598c0f44568d8b956479249995",
           "notes": "",
           "syncedAt": "2026-12-10T19:16:05.591Z"
+        }
+      ]
+    },
+    "hackerrank:py-introduction:python-arithmetic-operators": {
+      "key": "hackerrank:py-introduction:python-arithmetic-operators",
+      "platform": "hackerrank",
+      "id": "",
+      "paddedId": "",
+      "slug": "python-arithmetic-operators",
+      "title": "Arithmetic Operators",
+      "difficulty": "Easy",
+      "track": "Introduction",
+      "trackSlug": "py-introduction",
+      "topics": [
+        "Introduction"
+      ],
+      "url": "https://www.hackerrank.com/challenges/python-arithmetic-operators/problem",
+      "folderPath": "hackerrank/py-introduction/python-arithmetic-operators",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_approach_1.py",
+          "approach": "Approach 1",
+          "timeComplexity": "",
+          "spaceComplexity": "",
+          "runtime": "",
+          "runtimePercentile": null,
+          "memory": "",
+          "memoryPercentile": null,
+          "score": "10.0",
+          "testCases": "2/2",
+          "submissionId": "443844584",
+          "codeHash": "867f687f37da122f52d7d6268077e0bc72912cda38b91a76d6d2abb7d74050f6",
+          "notes": "",
+          "syncedAt": "2026-12-11T06:05:32.491Z"
         }
       ]
     }
