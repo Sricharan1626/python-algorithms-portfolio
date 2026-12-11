@@ -1,6 +1,6 @@
 # LeetCode Python Solutions
 
-![Solved: 10](https://img.shields.io/badge/Solved-10-ffa116?style=flat-square) ![Approaches: 11](https://img.shields.io/badge/Approaches-11-0ea5e9?style=flat-square) ![Easy: 9](https://img.shields.io/badge/Easy-9-22c55e?style=flat-square) ![Medium: 1](https://img.shields.io/badge/Medium-1-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
+![Solved: 11](https://img.shields.io/badge/Solved-11-ffa116?style=flat-square) ![Approaches: 12](https://img.shields.io/badge/Approaches-12-0ea5e9?style=flat-square) ![Easy: 10](https://img.shields.io/badge/Easy-10-22c55e?style=flat-square) ![Medium: 1](https://img.shields.io/badge/Medium-1-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
 
 [← Back to Portfolio Dashboard](../README.md)
 
@@ -14,6 +14,7 @@
 | 169 | [Majority Element](./easy/0169-majority-element/) | Easy | `Array` `Hash Table` `Divide and Conquer` | 1 | `O(1)` / `O(1)` | [`01_hash_map.py`](./easy/0169-majority-element/01_hash_map.py) |
 | 217 | [Contains Duplicate](./easy/0217-contains-duplicate/) | Easy | `Array` `Hash Table` `Sorting` | 2 | `O(1)` / `O(1)` | [`02_union_find.py`](./easy/0217-contains-duplicate/02_union_find.py) |
 | 242 | [Valid Anagram](./easy/0242-valid-anagram/) | Easy | `Hash Table` `String` `Sorting` | 1 | — | [`01_approach_1.py`](./easy/0242-valid-anagram/01_approach_1.py) |
+| 349 | [Intersection of Two Arrays](./easy/0349-intersection-of-two-arrays/) | Easy | `Array` `Hash Table` `Two Pointers` | 1 | `O(n)` / `O(1)` | [`01_hash_map.py`](./easy/0349-intersection-of-two-arrays/01_hash_map.py) |
 | 1480 | [Running Sum of 1d Array](./easy/1480-running-sum-of-1d-array/) | Easy | `Array` `Prefix Sum` | 1 | `O(n)` / `O(1)` | [`01_brute_force.py`](./easy/1480-running-sum-of-1d-array/01_brute_force.py) |
 | 1672 | [Richest Customer Wealth](./easy/1672-richest-customer-wealth/) | Easy | `Array` `Matrix` | 1 | `O(n)` / `O(1)` | [`01_ietrations.py`](./easy/1672-richest-customer-wealth/01_ietrations.py) |
 | 1929 | [Concatenation of Array](./easy/1929-concatenation-of-array/) | Easy | `Array` `Simulation` | 1 | `O(1)` / `O(1)` | [`01_concat_of_array.py`](./easy/1929-concatenation-of-array/01_concat_of_array.py) |

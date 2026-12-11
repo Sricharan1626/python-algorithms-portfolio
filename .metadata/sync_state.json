@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T13:14:03.409Z",
+  "updatedAt": "2026-12-11T13:18:59.300Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -488,6 +488,45 @@
           "codeHash": "ee81d5912527918b376394b2dc428b0edbe17aa2d0377d0ac2bd35127a78b1b8",
           "notes": "",
           "syncedAt": "2026-12-11T13:14:03.409Z"
+        }
+      ]
+    },
+    "leetcode:intersection-of-two-arrays": {
+      "key": "leetcode:intersection-of-two-arrays",
+      "platform": "leetcode",
+      "id": "349",
+      "paddedId": "0349",
+      "slug": "intersection-of-two-arrays",
+      "title": "Intersection of Two Arrays",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "leetcode/easy/0349-intersection-of-two-arrays",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_hash_map.py",
+          "approach": "Hash Map",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "1 ms",
+          "runtimePercentile": 58.7733,
+          "memory": "12.1 MB",
+          "memoryPercentile": 85.9349,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214749807",
+          "codeHash": "d940c558229e6f7f1c5bf62bd30fc06a02d84ac539bfe1f3ef06f154f0f7460b",
+          "notes": "",
+          "syncedAt": "2026-12-11T13:18:59.300Z"
         }
       ]
     }
