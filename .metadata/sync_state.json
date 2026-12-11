@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T06:37:53.890Z",
+  "updatedAt": "2026-12-11T06:38:57.958Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -286,6 +286,23 @@
           "codeHash": "69fc922584387a7b51b40677fe285b328ea73d04e29886c04d56133848e0a67b",
           "notes": "",
           "syncedAt": "2026-12-11T06:37:53.890Z"
+        },
+        {
+          "index": 2,
+          "fileName": "02_union_find.py",
+          "approach": "Union Find",
+          "timeComplexity": "O(1)",
+          "spaceComplexity": "O(1)",
+          "runtime": "21 ms",
+          "runtimePercentile": 89.16490000000003,
+          "memory": "25.8 MB",
+          "memoryPercentile": 65.42670000000001,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2214496982",
+          "codeHash": "fe2d10ae2014e9edbe80c69c39d2fb731b86c352786a700707fa89286318360f",
+          "notes": "",
+          "syncedAt": "2026-12-11T06:38:57.958Z"
         }
       ]
     }
