@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T14:43:56.871Z",
+  "updatedAt": "2026-12-12T08:16:49.562Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -650,6 +650,42 @@
           "codeHash": "175dc7b832f42834f6644c33de3199570517d3843e94ee81ae928ddbfa8875d0",
           "notes": "",
           "syncedAt": "2026-12-11T14:43:56.871Z"
+        }
+      ]
+    },
+    "leetcode:remove-duplicates-from-sorted-array": {
+      "key": "leetcode:remove-duplicates-from-sorted-array",
+      "platform": "leetcode",
+      "id": "26",
+      "paddedId": "0026",
+      "slug": "remove-duplicates-from-sorted-array",
+      "title": "Remove Duplicates from Sorted Array",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "folderPath": "leetcode/easy/0026-remove-duplicates-from-sorted-array",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_traversal.py",
+          "approach": "Traversal",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "2 ms",
+          "runtimePercentile": 84.90990000000001,
+          "memory": "13.8 MB",
+          "memoryPercentile": 10.698299999999993,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2215264027",
+          "codeHash": "6f424a384acede15bcb4a0c68e44076a9cc3dd5444c9298ad91f40f0c827e82e",
+          "notes": "",
+          "syncedAt": "2026-12-12T08:16:49.562Z"
         }
       ]
     }
