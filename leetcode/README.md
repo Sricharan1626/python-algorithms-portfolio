@@ -1,6 +1,6 @@
 # LeetCode Python Solutions
 
-![Solved: 15](https://img.shields.io/badge/Solved-15-ffa116?style=flat-square) ![Approaches: 17](https://img.shields.io/badge/Approaches-17-0ea5e9?style=flat-square) ![Easy: 14](https://img.shields.io/badge/Easy-14-22c55e?style=flat-square) ![Medium: 1](https://img.shields.io/badge/Medium-1-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
+![Solved: 16](https://img.shields.io/badge/Solved-16-ffa116?style=flat-square) ![Approaches: 18](https://img.shields.io/badge/Approaches-18-0ea5e9?style=flat-square) ![Easy: 15](https://img.shields.io/badge/Easy-15-22c55e?style=flat-square) ![Medium: 1](https://img.shields.io/badge/Medium-1-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
 
 [← Back to Portfolio Dashboard](../README.md)
 
@@ -18,6 +18,7 @@
 | 344 | [Reverse String](./easy/0344-reverse-string/) | Easy | `Two Pointers` `String` | 1 | `O(n)` / `O(1)` | [`01_two_pointers.py`](./easy/0344-reverse-string/01_two_pointers.py) |
 | 349 | [Intersection of Two Arrays](./easy/0349-intersection-of-two-arrays/) | Easy | `Array` `Hash Table` `Two Pointers` | 2 | `O(1)` / `O(1)` | [`02_hash_map.py`](./easy/0349-intersection-of-two-arrays/02_hash_map.py) |
 | 485 | [Max Consecutive Ones](./easy/0485-max-consecutive-ones/) | Easy | `Array` | 1 | `O(n)` / `O(1)` | [`01_array.py`](./easy/0485-max-consecutive-ones/01_array.py) |
+| 977 | [Squares of a Sorted Array](./easy/0977-squares-of-a-sorted-array/) | Easy | `Array` `Two Pointers` `Sorting` | 1 | `O(n)` / `O(1)` | [`01_array.py`](./easy/0977-squares-of-a-sorted-array/01_array.py) |
 | 1470 | [Shuffle the Array](./easy/1470-shuffle-the-array/) | Easy | `Array` | 1 | `O(n)` / `O(1)` | [`01_approach_1.py`](./easy/1470-shuffle-the-array/01_approach_1.py) |
 | 1480 | [Running Sum of 1d Array](./easy/1480-running-sum-of-1d-array/) | Easy | `Array` `Prefix Sum` | 1 | `O(n)` / `O(1)` | [`01_brute_force.py`](./easy/1480-running-sum-of-1d-array/01_brute_force.py) |
 | 1672 | [Richest Customer Wealth](./easy/1672-richest-customer-wealth/) | Easy | `Array` `Matrix` | 1 | `O(n)` / `O(1)` | [`01_ietrations.py`](./easy/1672-richest-customer-wealth/01_ietrations.py) |

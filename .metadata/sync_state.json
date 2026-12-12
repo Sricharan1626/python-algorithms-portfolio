@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T08:16:49.562Z",
+  "updatedAt": "2026-12-12T08:23:05.438Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -686,6 +686,43 @@
           "codeHash": "6f424a384acede15bcb4a0c68e44076a9cc3dd5444c9298ad91f40f0c827e82e",
           "notes": "",
           "syncedAt": "2026-12-12T08:16:49.562Z"
+        }
+      ]
+    },
+    "leetcode:squares-of-a-sorted-array": {
+      "key": "leetcode:squares-of-a-sorted-array",
+      "platform": "leetcode",
+      "id": "977",
+      "paddedId": "0977",
+      "slug": "squares-of-a-sorted-array",
+      "title": "Squares of a Sorted Array",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "folderPath": "leetcode/easy/0977-squares-of-a-sorted-array",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_array.py",
+          "approach": "Array",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "10 ms",
+          "runtimePercentile": 85.9938,
+          "memory": "14 MB",
+          "memoryPercentile": 82.81819999999998,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2215271023",
+          "codeHash": "49ff9eda34b14fd0e6939aaeb05d4e921fa72bcf9df5a92df3e695e4ba30d0ae",
+          "notes": "",
+          "syncedAt": "2026-12-12T08:23:05.438Z"
         }
       ]
     }
