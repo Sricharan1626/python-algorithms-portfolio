@@ -1,6 +1,6 @@
 # LeetCode Python Solutions
 
-![Solved: 16](https://img.shields.io/badge/Solved-16-ffa116?style=flat-square) ![Approaches: 18](https://img.shields.io/badge/Approaches-18-0ea5e9?style=flat-square) ![Easy: 15](https://img.shields.io/badge/Easy-15-22c55e?style=flat-square) ![Medium: 1](https://img.shields.io/badge/Medium-1-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
+![Solved: 17](https://img.shields.io/badge/Solved-17-ffa116?style=flat-square) ![Approaches: 19](https://img.shields.io/badge/Approaches-19-0ea5e9?style=flat-square) ![Easy: 15](https://img.shields.io/badge/Easy-15-22c55e?style=flat-square) ![Medium: 2](https://img.shields.io/badge/Medium-2-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
 
 [← Back to Portfolio Dashboard](../README.md)
 
@@ -12,6 +12,7 @@
 | 121 | [Best Time to Buy and Sell Stock](./easy/0121-best-time-to-buy-and-sell-stock/) | Easy | `Array` `Dynamic Programming` | 1 | — | [`01_approach_1.py`](./easy/0121-best-time-to-buy-and-sell-stock/01_approach_1.py) |
 | 125 | [Valid Palindrome](./easy/0125-valid-palindrome/) | Easy | `Two Pointers` `String` | 1 | — | [`01_approach_1.py`](./easy/0125-valid-palindrome/01_approach_1.py) |
 | 136 | [Single Number](./easy/0136-single-number/) | Easy | `Array` `Bit Manipulation` | 1 | `O(n)` / `O(1)` | [`01_hash_map.py`](./easy/0136-single-number/01_hash_map.py) |
+| 167 | [Two Sum II - Input Array Is Sorted](./medium/0167-two-sum-ii-input-array-is-sorted/) | Medium | `Array` `Two Pointers` `Binary Search` | 1 | `O(1)` | [`01_two_pointers.py`](./medium/0167-two-sum-ii-input-array-is-sorted/01_two_pointers.py) |
 | 169 | [Majority Element](./easy/0169-majority-element/) | Easy | `Array` `Hash Table` `Divide and Conquer` | 1 | `O(1)` / `O(1)` | [`01_hash_map.py`](./easy/0169-majority-element/01_hash_map.py) |
 | 217 | [Contains Duplicate](./easy/0217-contains-duplicate/) | Easy | `Array` `Hash Table` `Sorting` | 2 | `O(1)` / `O(1)` | [`02_union_find.py`](./easy/0217-contains-duplicate/02_union_find.py) |
 | 242 | [Valid Anagram](./easy/0242-valid-anagram/) | Easy | `Hash Table` `String` `Sorting` | 1 | — | [`01_approach_1.py`](./easy/0242-valid-anagram/01_approach_1.py) |

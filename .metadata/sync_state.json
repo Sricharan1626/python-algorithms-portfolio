@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T08:23:05.438Z",
+  "updatedAt": "2026-12-12T11:46:59.060Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -723,6 +723,43 @@
           "codeHash": "49ff9eda34b14fd0e6939aaeb05d4e921fa72bcf9df5a92df3e695e4ba30d0ae",
           "notes": "",
           "syncedAt": "2026-12-12T08:23:05.438Z"
+        }
+      ]
+    },
+    "leetcode:two-sum-ii-input-array-is-sorted": {
+      "key": "leetcode:two-sum-ii-input-array-is-sorted",
+      "platform": "leetcode",
+      "id": "167",
+      "paddedId": "0167",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "difficulty": "Medium",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Binary Search"
+      ],
+      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "folderPath": "leetcode/medium/0167-two-sum-ii-input-array-is-sorted",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_two_pointers.py",
+          "approach": "Two Pointers",
+          "timeComplexity": "",
+          "spaceComplexity": "O(1)",
+          "runtime": "9 ms",
+          "runtimePercentile": 85.43239999999999,
+          "memory": "14.1 MB",
+          "memoryPercentile": 79.60809999999998,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2215384462",
+          "codeHash": "a11c9908a6edb306ee8b31cd7c5a20138d2f58659020bbcc41fe7ec78e57b95f",
+          "notes": "",
+          "syncedAt": "2026-12-12T11:46:59.060Z"
         }
       ]
     }
