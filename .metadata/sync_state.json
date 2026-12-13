@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T05:28:03.373Z",
+  "updatedAt": "2026-12-13T13:34:15.740Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -796,6 +796,44 @@
           "codeHash": "913fbbf8f4fcd292b1d4adbbcb3fd9aec8be59f19f0a500ab5776a9dc0ed7eab",
           "notes": "",
           "syncedAt": "2026-12-13T05:28:03.373Z"
+        }
+      ]
+    },
+    "leetcode:permutation-in-string": {
+      "key": "leetcode:permutation-in-string",
+      "platform": "leetcode",
+      "id": "567",
+      "paddedId": "0567",
+      "slug": "permutation-in-string",
+      "title": "Permutation in String",
+      "difficulty": "Medium",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Hash Table",
+        "Two Pointers",
+        "String",
+        "Sliding Window"
+      ],
+      "url": "https://leetcode.com/problems/permutation-in-string/",
+      "folderPath": "leetcode/medium/0567-permutation-in-string",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_sliding_window.py",
+          "approach": "Sliding Window",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "1184 ms",
+          "runtimePercentile": 13.379300000000082,
+          "memory": "19.2 MB",
+          "memoryPercentile": 47.46779999999998,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2216172613",
+          "codeHash": "55e76443f07ff778e7aed7fdd7d0c3ee4d18865e04c05d9993e25ab327a7a612",
+          "notes": "",
+          "syncedAt": "2026-12-13T13:34:15.740Z"
         }
       ]
     }
