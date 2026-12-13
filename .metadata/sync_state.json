@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T13:34:15.740Z",
+  "updatedAt": "2026-12-13T17:55:10.362Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -834,6 +834,43 @@
           "codeHash": "55e76443f07ff778e7aed7fdd7d0c3ee4d18865e04c05d9993e25ab327a7a612",
           "notes": "",
           "syncedAt": "2026-12-13T13:34:15.740Z"
+        }
+      ]
+    },
+    "leetcode:baseball-game": {
+      "key": "leetcode:baseball-game",
+      "platform": "leetcode",
+      "id": "682",
+      "paddedId": "0682",
+      "slug": "baseball-game",
+      "title": "Baseball Game",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Stack",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/baseball-game/",
+      "folderPath": "leetcode/easy/0682-baseball-game",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_stacks.py",
+          "approach": "Stacks",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "0 ms",
+          "runtimePercentile": 100,
+          "memory": "19.3 MB",
+          "memoryPercentile": 71.55180000000001,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2216350861",
+          "codeHash": "41eb09dc263d7830e66f27ca1d723d0faf797c7bcc4de3daab3a18fef35d3e04",
+          "notes": "",
+          "syncedAt": "2026-12-13T17:55:10.362Z"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # LeetCode Python Solutions
 
-![Solved: 19](https://img.shields.io/badge/Solved-19-ffa116?style=flat-square) ![Approaches: 21](https://img.shields.io/badge/Approaches-21-0ea5e9?style=flat-square) ![Easy: 16](https://img.shields.io/badge/Easy-16-22c55e?style=flat-square) ![Medium: 3](https://img.shields.io/badge/Medium-3-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
+![Solved: 20](https://img.shields.io/badge/Solved-20-ffa116?style=flat-square) ![Approaches: 22](https://img.shields.io/badge/Approaches-22-0ea5e9?style=flat-square) ![Easy: 17](https://img.shields.io/badge/Easy-17-22c55e?style=flat-square) ![Medium: 3](https://img.shields.io/badge/Medium-3-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
 
 [← Back to Portfolio Dashboard](../README.md)
 
@@ -21,6 +21,7 @@
 | 485 | [Max Consecutive Ones](./easy/0485-max-consecutive-ones/) | Easy | `Array` | 1 | `O(n)` / `O(1)` | [`01_array.py`](./easy/0485-max-consecutive-ones/01_array.py) |
 | 567 | [Permutation in String](./medium/0567-permutation-in-string/) | Medium | `Hash Table` `Two Pointers` `String` | 1 | `O(n)` / `O(1)` | [`01_sliding_window.py`](./medium/0567-permutation-in-string/01_sliding_window.py) |
 | 643 | [Maximum Average Subarray I](./easy/0643-maximum-average-subarray-i/) | Easy | `Array` `Sliding Window` | 1 | `O(n)` / `O(1)` | [`01_sliding_window.py`](./easy/0643-maximum-average-subarray-i/01_sliding_window.py) |
+| 682 | [Baseball Game](./easy/0682-baseball-game/) | Easy | `Array` `Stack` `Simulation` | 1 | `O(n)` / `O(1)` | [`01_stacks.py`](./easy/0682-baseball-game/01_stacks.py) |
 | 977 | [Squares of a Sorted Array](./easy/0977-squares-of-a-sorted-array/) | Easy | `Array` `Two Pointers` `Sorting` | 1 | `O(n)` / `O(1)` | [`01_array.py`](./easy/0977-squares-of-a-sorted-array/01_array.py) |
 | 1470 | [Shuffle the Array](./easy/1470-shuffle-the-array/) | Easy | `Array` | 1 | `O(n)` / `O(1)` | [`01_approach_1.py`](./easy/1470-shuffle-the-array/01_approach_1.py) |
 | 1480 | [Running Sum of 1d Array](./easy/1480-running-sum-of-1d-array/) | Easy | `Array` `Prefix Sum` | 1 | `O(n)` / `O(1)` | [`01_brute_force.py`](./easy/1480-running-sum-of-1d-array/01_brute_force.py) |
