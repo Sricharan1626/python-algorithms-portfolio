@@ -1,6 +1,6 @@
 # Python Algorithms & Problem Solving Portfolio
 
-![Problems Solved: 20](https://img.shields.io/badge/Problems%20Solved-20-10b981?style=flat-square) ![Python Solutions: 22](https://img.shields.io/badge/Python%20Solutions-22-3776ab?style=flat-square) ![LeetCode: 17](https://img.shields.io/badge/LeetCode-17-ffa116?style=flat-square) ![HackerRank: 3](https://img.shields.io/badge/HackerRank-3-00ea64?style=flat-square) ![Last Synced: 2026-12-12](https://img.shields.io/badge/Last%20Synced-2026--12--12-6366f1?style=flat-square)
+![Problems Solved: 21](https://img.shields.io/badge/Problems%20Solved-21-10b981?style=flat-square) ![Python Solutions: 23](https://img.shields.io/badge/Python%20Solutions-23-3776ab?style=flat-square) ![LeetCode: 18](https://img.shields.io/badge/LeetCode-18-ffa116?style=flat-square) ![HackerRank: 3](https://img.shields.io/badge/HackerRank-3-00ea64?style=flat-square) ![Last Synced: 2026-12-13](https://img.shields.io/badge/Last%20Synced-2026--12--13-6366f1?style=flat-square)
 
 Structured collection of **Python 3** solutions across **LeetCode** and **HackerRank**, organized by platform, difficulty, and track — including multi-approach comparisons, time/space complexity analysis, and problem-solving intuition.
 
@@ -8,9 +8,9 @@ Structured collection of **Python 3** solutions across **LeetCode** and **Hacker
 
 | Category | Solved | Share | Link |
 | :--- | :---: | :--- | :--- |
-| **LeetCode** | 17 | `███████████████░░░` **85%** | [Browse LeetCode](./leetcode/README.md) |
-| **HackerRank** | 3 | `███░░░░░░░░░░░░░░░` **15%** | [Browse HackerRank](./hackerrank/README.md) |
-| **Easy** | 18 | `████████████████░░` **90%** | — |
+| **LeetCode** | 18 | `███████████████░░░` **86%** | [Browse LeetCode](./leetcode/README.md) |
+| **HackerRank** | 3 | `███░░░░░░░░░░░░░░░` **14%** | [Browse HackerRank](./hackerrank/README.md) |
+| **Easy** | 19 | `████████████████░░` **90%** | — |
 | **Medium** | 2 | `██░░░░░░░░░░░░░░░░` **10%** | — |
 | **Hard** | 0 | `░░░░░░░░░░░░░░░░░░` **0%** | — |
 
@@ -18,7 +18,7 @@ Structured collection of **Python 3** solutions across **LeetCode** and **Hacker
 
 | Topic / Track | Problems | Easy | Medium | Hard |
 | :--- | :---: | :---: | :---: | :---: |
-| `Array` | **14** | 12 | 2 | 0 |
+| `Array` | **15** | 13 | 2 | 0 |
 | `Two Pointers` | **6** | 5 | 1 | 0 |
 | `Hash Table` | **5** | 4 | 1 | 0 |
 | `Sorting` | **5** | 5 | 0 | 0 |
@@ -38,6 +38,7 @@ Structured collection of **Python 3** solutions across **LeetCode** and **Hacker
 
 | Date | Platform | Problem | Difficulty | Approach | Complexity | Solution |
 | :---: | :---: | :--- | :---: | :--- | :---: | :--- |
+| 2026-12-13 | LeetCode | [643. Maximum Average Subarray I](./leetcode/easy/0643-maximum-average-subarray-i/) | Easy | Sliding Window | `O(n)` / `O(1)` | [`01_sliding_window.py`](./leetcode/easy/0643-maximum-average-subarray-i/01_sliding_window.py) |
 | 2026-12-12 | LeetCode | [167. Two Sum II - Input Array Is Sorted](./leetcode/medium/0167-two-sum-ii-input-array-is-sorted/) | Medium | Two Pointers | `O(1)` | [`01_two_pointers.py`](./leetcode/medium/0167-two-sum-ii-input-array-is-sorted/01_two_pointers.py) |
 | 2026-12-12 | LeetCode | [977. Squares of a Sorted Array](./leetcode/easy/0977-squares-of-a-sorted-array/) | Easy | Array | `O(n)` / `O(1)` | [`01_array.py`](./leetcode/easy/0977-squares-of-a-sorted-array/01_array.py) |
 | 2026-12-12 | LeetCode | [26. Remove Duplicates from Sorted Array](./leetcode/easy/0026-remove-duplicates-from-sorted-array/) | Easy | Traversal | `O(n)` / `O(1)` | [`01_traversal.py`](./leetcode/easy/0026-remove-duplicates-from-sorted-array/01_traversal.py) |
@@ -47,7 +48,6 @@ Structured collection of **Python 3** solutions across **LeetCode** and **Hacker
 | 2026-12-11 | LeetCode | [349. Intersection of Two Arrays](./leetcode/easy/0349-intersection-of-two-arrays/) | Easy | Hash Map | `O(1)` / `O(1)` | [`02_hash_map.py`](./leetcode/easy/0349-intersection-of-two-arrays/02_hash_map.py) |
 | 2026-12-11 | LeetCode | [349. Intersection of Two Arrays](./leetcode/easy/0349-intersection-of-two-arrays/) | Easy | Hash Map | `O(n)` / `O(1)` | [`01_hash_map.py`](./leetcode/easy/0349-intersection-of-two-arrays/01_hash_map.py) |
 | 2026-12-11 | LeetCode | [136. Single Number](./leetcode/easy/0136-single-number/) | Easy | Hash Map | `O(n)` / `O(1)` | [`01_hash_map.py`](./leetcode/easy/0136-single-number/01_hash_map.py) |
-| 2026-12-11 | LeetCode | [169. Majority Element](./leetcode/easy/0169-majority-element/) | Easy | Hash Map | `O(1)` / `O(1)` | [`01_hash_map.py`](./leetcode/easy/0169-majority-element/01_hash_map.py) |
 
 ## Master Problem Index
 
@@ -67,6 +67,7 @@ Structured collection of **Python 3** solutions across **LeetCode** and **Hacker
 | LeetCode | [344. Reverse String](./leetcode/easy/0344-reverse-string/) | Easy | `Two Pointers` `String` | 1 | `O(n)` / `O(1)` | [`01_two_pointers.py`](./leetcode/easy/0344-reverse-string/01_two_pointers.py) |
 | LeetCode | [349. Intersection of Two Arrays](./leetcode/easy/0349-intersection-of-two-arrays/) | Easy | `Array` `Hash Table` `Two Pointers` | 2 | `O(1)` / `O(1)` | [`02_hash_map.py`](./leetcode/easy/0349-intersection-of-two-arrays/02_hash_map.py) |
 | LeetCode | [485. Max Consecutive Ones](./leetcode/easy/0485-max-consecutive-ones/) | Easy | `Array` | 1 | `O(n)` / `O(1)` | [`01_array.py`](./leetcode/easy/0485-max-consecutive-ones/01_array.py) |
+| LeetCode | [643. Maximum Average Subarray I](./leetcode/easy/0643-maximum-average-subarray-i/) | Easy | `Array` `Sliding Window` | 1 | `O(n)` / `O(1)` | [`01_sliding_window.py`](./leetcode/easy/0643-maximum-average-subarray-i/01_sliding_window.py) |
 | LeetCode | [977. Squares of a Sorted Array](./leetcode/easy/0977-squares-of-a-sorted-array/) | Easy | `Array` `Two Pointers` `Sorting` | 1 | `O(n)` / `O(1)` | [`01_array.py`](./leetcode/easy/0977-squares-of-a-sorted-array/01_array.py) |
 | LeetCode | [1470. Shuffle the Array](./leetcode/easy/1470-shuffle-the-array/) | Easy | `Array` | 1 | `O(n)` / `O(1)` | [`01_approach_1.py`](./leetcode/easy/1470-shuffle-the-array/01_approach_1.py) |
 | LeetCode | [1480. Running Sum of 1d Array](./leetcode/easy/1480-running-sum-of-1d-array/) | Easy | `Array` `Prefix Sum` | 1 | `O(n)` / `O(1)` | [`01_brute_force.py`](./leetcode/easy/1480-running-sum-of-1d-array/01_brute_force.py) |

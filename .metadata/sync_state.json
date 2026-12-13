@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T11:46:59.060Z",
+  "updatedAt": "2026-12-13T05:28:03.373Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -760,6 +760,42 @@
           "codeHash": "a11c9908a6edb306ee8b31cd7c5a20138d2f58659020bbcc41fe7ec78e57b95f",
           "notes": "",
           "syncedAt": "2026-12-12T11:46:59.060Z"
+        }
+      ]
+    },
+    "leetcode:maximum-average-subarray-i": {
+      "key": "leetcode:maximum-average-subarray-i",
+      "platform": "leetcode",
+      "id": "643",
+      "paddedId": "0643",
+      "slug": "maximum-average-subarray-i",
+      "title": "Maximum Average Subarray I",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Sliding Window"
+      ],
+      "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "folderPath": "leetcode/easy/0643-maximum-average-subarray-i",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_sliding_window.py",
+          "approach": "Sliding Window",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "83 ms",
+          "runtimePercentile": 24.495000000000022,
+          "memory": "29.4 MB",
+          "memoryPercentile": 12.70149999999998,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2215914535",
+          "codeHash": "913fbbf8f4fcd292b1d4adbbcb3fd9aec8be59f19f0a500ab5776a9dc0ed7eab",
+          "notes": "",
+          "syncedAt": "2026-12-13T05:28:03.373Z"
         }
       ]
     }
