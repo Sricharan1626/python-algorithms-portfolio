@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T17:55:10.362Z",
+  "updatedAt": "2026-12-14T11:38:32.197Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -871,6 +871,42 @@
           "codeHash": "41eb09dc263d7830e66f27ca1d723d0faf797c7bcc4de3daab3a18fef35d3e04",
           "notes": "",
           "syncedAt": "2026-12-13T17:55:10.362Z"
+        }
+      ]
+    },
+    "leetcode:remove-all-adjacent-duplicates-in-string": {
+      "key": "leetcode:remove-all-adjacent-duplicates-in-string",
+      "platform": "leetcode",
+      "id": "1047",
+      "paddedId": "1047",
+      "slug": "remove-all-adjacent-duplicates-in-string",
+      "title": "Remove All Adjacent Duplicates In String",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "String",
+        "Stack"
+      ],
+      "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
+      "folderPath": "leetcode/easy/1047-remove-all-adjacent-duplicates-in-string",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_stacks.py",
+          "approach": "Stacks",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(n)",
+          "runtime": "60 ms",
+          "runtimePercentile": 18.091999999999985,
+          "memory": "16.1 MB",
+          "memoryPercentile": 5.345699999999984,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2216840907",
+          "codeHash": "04b6f1e9753ded85ea6e17b6c41fc29c068782d35f3431ac9e41fccddd8c9694",
+          "notes": "",
+          "syncedAt": "2026-12-14T11:38:32.197Z"
         }
       ]
     }

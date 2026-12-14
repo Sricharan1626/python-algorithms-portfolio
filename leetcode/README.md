@@ -1,6 +1,6 @@
 # LeetCode Python Solutions
 
-![Solved: 20](https://img.shields.io/badge/Solved-20-ffa116?style=flat-square) ![Approaches: 22](https://img.shields.io/badge/Approaches-22-0ea5e9?style=flat-square) ![Easy: 17](https://img.shields.io/badge/Easy-17-22c55e?style=flat-square) ![Medium: 3](https://img.shields.io/badge/Medium-3-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
+![Solved: 21](https://img.shields.io/badge/Solved-21-ffa116?style=flat-square) ![Approaches: 23](https://img.shields.io/badge/Approaches-23-0ea5e9?style=flat-square) ![Easy: 18](https://img.shields.io/badge/Easy-18-22c55e?style=flat-square) ![Medium: 3](https://img.shields.io/badge/Medium-3-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
 
 [← Back to Portfolio Dashboard](../README.md)
 
@@ -23,6 +23,7 @@
 | 643 | [Maximum Average Subarray I](./easy/0643-maximum-average-subarray-i/) | Easy | `Array` `Sliding Window` | 1 | `O(n)` / `O(1)` | [`01_sliding_window.py`](./easy/0643-maximum-average-subarray-i/01_sliding_window.py) |
 | 682 | [Baseball Game](./easy/0682-baseball-game/) | Easy | `Array` `Stack` `Simulation` | 1 | `O(n)` / `O(1)` | [`01_stacks.py`](./easy/0682-baseball-game/01_stacks.py) |
 | 977 | [Squares of a Sorted Array](./easy/0977-squares-of-a-sorted-array/) | Easy | `Array` `Two Pointers` `Sorting` | 1 | `O(n)` / `O(1)` | [`01_array.py`](./easy/0977-squares-of-a-sorted-array/01_array.py) |
+| 1047 | [Remove All Adjacent Duplicates In String](./easy/1047-remove-all-adjacent-duplicates-in-string/) | Easy | `String` `Stack` | 1 | `O(n)` / `O(n)` | [`01_stacks.py`](./easy/1047-remove-all-adjacent-duplicates-in-string/01_stacks.py) |
 | 1470 | [Shuffle the Array](./easy/1470-shuffle-the-array/) | Easy | `Array` | 1 | `O(n)` / `O(1)` | [`01_approach_1.py`](./easy/1470-shuffle-the-array/01_approach_1.py) |
 | 1480 | [Running Sum of 1d Array](./easy/1480-running-sum-of-1d-array/) | Easy | `Array` `Prefix Sum` | 1 | `O(n)` / `O(1)` | [`01_brute_force.py`](./easy/1480-running-sum-of-1d-array/01_brute_force.py) |
 | 1672 | [Richest Customer Wealth](./easy/1672-richest-customer-wealth/) | Easy | `Array` `Matrix` | 1 | `O(n)` / `O(1)` | [`01_ietrations.py`](./easy/1672-richest-customer-wealth/01_ietrations.py) |
