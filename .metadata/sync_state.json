@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:38:32.197Z",
+  "updatedAt": "2026-12-14T13:53:39.336Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -907,6 +907,42 @@
           "codeHash": "04b6f1e9753ded85ea6e17b6c41fc29c068782d35f3431ac9e41fccddd8c9694",
           "notes": "",
           "syncedAt": "2026-12-14T11:38:32.197Z"
+        }
+      ]
+    },
+    "leetcode:min-stack": {
+      "key": "leetcode:min-stack",
+      "platform": "leetcode",
+      "id": "155",
+      "paddedId": "0155",
+      "slug": "min-stack",
+      "title": "Min Stack",
+      "difficulty": "Medium",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Stack",
+        "Design"
+      ],
+      "url": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "leetcode/medium/0155-min-stack",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_stacks.py",
+          "approach": "Stacks",
+          "timeComplexity": "O(1)",
+          "spaceComplexity": "O(n)",
+          "runtime": "257 ms",
+          "runtimePercentile": 84.58740000000009,
+          "memory": "32.1 MB",
+          "memoryPercentile": 43.49750000000002,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2216920592",
+          "codeHash": "12c6e27e30724caedc9e55b0bc269829075596d96bcbf040069e0d9b5dad88b2",
+          "notes": "",
+          "syncedAt": "2026-12-14T13:53:39.336Z"
         }
       ]
     }
