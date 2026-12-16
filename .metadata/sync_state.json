@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T13:53:39.336Z",
+  "updatedAt": "2026-12-16T18:57:57.196Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -943,6 +943,44 @@
           "codeHash": "12c6e27e30724caedc9e55b0bc269829075596d96bcbf040069e0d9b5dad88b2",
           "notes": "",
           "syncedAt": "2026-12-14T13:53:39.336Z"
+        }
+      ]
+    },
+    "leetcode:binary-search": {
+      "key": "leetcode:binary-search",
+      "platform": "leetcode",
+      "id": "704",
+      "paddedId": "0704",
+      "slug": "binary-search",
+      "title": "Binary Search",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "url": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "leetcode/easy/0704-binary-search",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_binary_search.c",
+          "language": "C",
+          "ext": ".c",
+          "approach": "Binary Search",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "0 ms",
+          "runtimePercentile": 100,
+          "memory": "9.9 MB",
+          "memoryPercentile": 49.3615,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2218666604",
+          "codeHash": "ecc3b11da38fc7840d701e9f0bc658aa43f5028aa6cfb9dfc310b5caab0c1dd1",
+          "notes": "",
+          "syncedAt": "2026-12-16T18:57:57.196Z"
         }
       ]
     }
