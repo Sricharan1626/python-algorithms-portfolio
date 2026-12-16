@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-![Solved: 23](https://img.shields.io/badge/Solved-23-ffa116?style=flat-square) ![Approaches: 25](https://img.shields.io/badge/Approaches-25-0ea5e9?style=flat-square) ![Python 3: 24](https://img.shields.io/badge/Python%203-24-3776ab?style=flat-square) ![C: 1](https://img.shields.io/badge/C-1-555555?style=flat-square) ![Easy: 19](https://img.shields.io/badge/Easy-19-22c55e?style=flat-square) ![Medium: 4](https://img.shields.io/badge/Medium-4-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
+![Solved: 24](https://img.shields.io/badge/Solved-24-ffa116?style=flat-square) ![Approaches: 26](https://img.shields.io/badge/Approaches-26-0ea5e9?style=flat-square) ![Python 3: 24](https://img.shields.io/badge/Python%203-24-3776ab?style=flat-square) ![C: 2](https://img.shields.io/badge/C-2-555555?style=flat-square) ![Easy: 20](https://img.shields.io/badge/Easy-20-22c55e?style=flat-square) ![Medium: 4](https://img.shields.io/badge/Medium-4-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
 
 [← Back to Portfolio Dashboard](../README.md)
 
@@ -9,6 +9,7 @@
 | # | Problem | Difficulty | Topics | Languages | Approaches | Best Complexity | Latest Solution |
 | :---: | :--- | :---: | :--- | :---: | :---: | :---: | :--- |
 | 26 | [Remove Duplicates from Sorted Array](./easy/0026-remove-duplicates-from-sorted-array/) | Easy | `Array` `Two Pointers` | `Python 3` | 1 | `O(n)` / `O(1)` | [`01_traversal.py`](./easy/0026-remove-duplicates-from-sorted-array/01_traversal.py) |
+| 35 | [Search Insert Position](./easy/0035-search-insert-position/) | Easy | `Array` `Binary Search` | `C` | 1 | `O(log n)` / `O(1)` | [`01_binary_search.c`](./easy/0035-search-insert-position/01_binary_search.c) |
 | 121 | [Best Time to Buy and Sell Stock](./easy/0121-best-time-to-buy-and-sell-stock/) | Easy | `Array` `Dynamic Programming` | `Python 3` | 1 | — | [`01_approach_1.py`](./easy/0121-best-time-to-buy-and-sell-stock/01_approach_1.py) |
 | 125 | [Valid Palindrome](./easy/0125-valid-palindrome/) | Easy | `Two Pointers` `String` | `Python 3` | 1 | — | [`01_approach_1.py`](./easy/0125-valid-palindrome/01_approach_1.py) |
 | 136 | [Single Number](./easy/0136-single-number/) | Easy | `Array` `Bit Manipulation` | `Python 3` | 1 | `O(n)` / `O(1)` | [`01_hash_map.py`](./easy/0136-single-number/01_hash_map.py) |

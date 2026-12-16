@@ -1,6 +1,6 @@
 # Algorithms & Problem Solving Portfolio
 
-![Problems Solved: 26](https://img.shields.io/badge/Problems%20Solved-26-10b981?style=flat-square) ![Total Solutions: 28](https://img.shields.io/badge/Total%20Solutions-28-0ea5e9?style=flat-square) ![Python 3: 27](https://img.shields.io/badge/Python%203-27-3776ab?style=flat-square) ![C: 1](https://img.shields.io/badge/C-1-555555?style=flat-square) ![LeetCode: 23](https://img.shields.io/badge/LeetCode-23-ffa116?style=flat-square) ![HackerRank: 3](https://img.shields.io/badge/HackerRank-3-00ea64?style=flat-square) ![Last Synced: 2026-12-16](https://img.shields.io/badge/Last%20Synced-2026--12--16-6366f1?style=flat-square)
+![Problems Solved: 27](https://img.shields.io/badge/Problems%20Solved-27-10b981?style=flat-square) ![Total Solutions: 29](https://img.shields.io/badge/Total%20Solutions-29-0ea5e9?style=flat-square) ![Python 3: 27](https://img.shields.io/badge/Python%203-27-3776ab?style=flat-square) ![C: 2](https://img.shields.io/badge/C-2-555555?style=flat-square) ![LeetCode: 24](https://img.shields.io/badge/LeetCode-24-ffa116?style=flat-square) ![HackerRank: 3](https://img.shields.io/badge/HackerRank-3-00ea64?style=flat-square) ![Last Synced: 2026-12-16](https://img.shields.io/badge/Last%20Synced-2026--12--16-6366f1?style=flat-square)
 
 Structured collection of **Python 3** and **C** solutions across **LeetCode** and **HackerRank**, organized by platform, difficulty, and track — including multi-approach comparisons, time/space complexity analysis, and problem-solving intuition.
 
@@ -8,24 +8,24 @@ Structured collection of **Python 3** and **C** solutions across **LeetCode** an
 
 | Category | Solved | Share | Link |
 | :--- | :---: | :--- | :--- |
-| **LeetCode** | 23 | `████████████████░░` **88%** | [Browse LeetCode](./leetcode/README.md) |
-| **HackerRank** | 3 | `██░░░░░░░░░░░░░░░░` **12%** | [Browse HackerRank](./hackerrank/README.md) |
-| **Easy** | 22 | `███████████████░░░` **85%** | — |
+| **LeetCode** | 24 | `████████████████░░` **89%** | [Browse LeetCode](./leetcode/README.md) |
+| **HackerRank** | 3 | `██░░░░░░░░░░░░░░░░` **11%** | [Browse HackerRank](./hackerrank/README.md) |
+| **Easy** | 23 | `███████████████░░░` **85%** | — |
 | **Medium** | 4 | `███░░░░░░░░░░░░░░░` **15%** | — |
 | **Hard** | 0 | `░░░░░░░░░░░░░░░░░░` **0%** | — |
-| **Python 3** | 25 | `█████████████████░` **96%** | 27 files |
-| **C** | 1 | `█░░░░░░░░░░░░░░░░░` **4%** | 1 files |
+| **Python 3** | 25 | `█████████████████░` **93%** | 27 files |
+| **C** | 2 | `█░░░░░░░░░░░░░░░░░` **7%** | 2 files |
 
 ## Topic & Track Coverage
 
 | Topic / Track | Problems | Easy | Medium | Hard |
 | :--- | :---: | :---: | :---: | :---: |
-| `Array` | **17** | 15 | 2 | 0 |
+| `Array` | **18** | 16 | 2 | 0 |
 | `Two Pointers` | **7** | 5 | 2 | 0 |
 | `Hash Table` | **6** | 4 | 2 | 0 |
 | `Sorting` | **5** | 5 | 0 | 0 |
 | `String` | **5** | 4 | 1 | 0 |
-| `Binary Search` | **3** | 2 | 1 | 0 |
+| `Binary Search` | **4** | 3 | 1 | 0 |
 | `Introduction` | **3** | 3 | 0 | 0 |
 | `Simulation` | **3** | 2 | 1 | 0 |
 | `Stack` | **3** | 2 | 1 | 0 |
@@ -40,6 +40,7 @@ Structured collection of **Python 3** and **C** solutions across **LeetCode** an
 
 | Date | Platform | Problem | Difficulty | Lang | Approach | Complexity | Solution |
 | :---: | :---: | :--- | :---: | :---: | :--- | :---: | :--- |
+| 2026-12-16 | LeetCode | [35. Search Insert Position](./leetcode/easy/0035-search-insert-position/) | Easy | `C` | Binary Search | `O(log n)` / `O(1)` | [`01_binary_search.c`](./leetcode/easy/0035-search-insert-position/01_binary_search.c) |
 | 2026-12-16 | LeetCode | [704. Binary Search](./leetcode/easy/0704-binary-search/) | Easy | `C` | Binary Search | `O(n)` / `O(1)` | [`01_binary_search.c`](./leetcode/easy/0704-binary-search/01_binary_search.c) |
 | 2026-12-14 | LeetCode | [155. Min Stack](./leetcode/medium/0155-min-stack/) | Medium | `Python 3` | Stacks | `O(1)` / `O(n)` | [`01_stacks.py`](./leetcode/medium/0155-min-stack/01_stacks.py) |
 | 2026-12-14 | LeetCode | [1047. Remove All Adjacent Duplicates In String](./leetcode/easy/1047-remove-all-adjacent-duplicates-in-string/) | Easy | `Python 3` | Stacks | `O(n)` / `O(n)` | [`01_stacks.py`](./leetcode/easy/1047-remove-all-adjacent-duplicates-in-string/01_stacks.py) |
@@ -49,7 +50,6 @@ Structured collection of **Python 3** and **C** solutions across **LeetCode** an
 | 2026-12-12 | LeetCode | [167. Two Sum II - Input Array Is Sorted](./leetcode/medium/0167-two-sum-ii-input-array-is-sorted/) | Medium | `Python 3` | Two Pointers | `O(1)` | [`01_two_pointers.py`](./leetcode/medium/0167-two-sum-ii-input-array-is-sorted/01_two_pointers.py) |
 | 2026-12-12 | LeetCode | [977. Squares of a Sorted Array](./leetcode/easy/0977-squares-of-a-sorted-array/) | Easy | `Python 3` | Array | `O(n)` / `O(1)` | [`01_array.py`](./leetcode/easy/0977-squares-of-a-sorted-array/01_array.py) |
 | 2026-12-12 | LeetCode | [26. Remove Duplicates from Sorted Array](./leetcode/easy/0026-remove-duplicates-from-sorted-array/) | Easy | `Python 3` | Traversal | `O(n)` / `O(1)` | [`01_traversal.py`](./leetcode/easy/0026-remove-duplicates-from-sorted-array/01_traversal.py) |
-| 2026-12-11 | LeetCode | [344. Reverse String](./leetcode/easy/0344-reverse-string/) | Easy | `Python 3` | Two Pointers | `O(n)` / `O(1)` | [`01_two_pointers.py`](./leetcode/easy/0344-reverse-string/01_two_pointers.py) |
 
 ## Master Problem Index
 
@@ -59,6 +59,7 @@ Structured collection of **Python 3** and **C** solutions across **LeetCode** an
 | HackerRank | [Python If-Else](./hackerrank/py-introduction/py-if-else/) | Easy | `Introduction` | `Python 3` | 1 | — | [`01_approach_1.py`](./hackerrank/py-introduction/py-if-else/01_approach_1.py) |
 | HackerRank | [Say "Hello, World!" With Python](./hackerrank/py-introduction/py-hello-world/) | Easy | `Introduction` | `Python 3` | 1 | — | [`01_approach_1.py`](./hackerrank/py-introduction/py-hello-world/01_approach_1.py) |
 | LeetCode | [26. Remove Duplicates from Sorted Array](./leetcode/easy/0026-remove-duplicates-from-sorted-array/) | Easy | `Array` `Two Pointers` | `Python 3` | 1 | `O(n)` / `O(1)` | [`01_traversal.py`](./leetcode/easy/0026-remove-duplicates-from-sorted-array/01_traversal.py) |
+| LeetCode | [35. Search Insert Position](./leetcode/easy/0035-search-insert-position/) | Easy | `Array` `Binary Search` | `C` | 1 | `O(log n)` / `O(1)` | [`01_binary_search.c`](./leetcode/easy/0035-search-insert-position/01_binary_search.c) |
 | LeetCode | [121. Best Time to Buy and Sell Stock](./leetcode/easy/0121-best-time-to-buy-and-sell-stock/) | Easy | `Array` `Dynamic Programming` | `Python 3` | 1 | — | [`01_approach_1.py`](./leetcode/easy/0121-best-time-to-buy-and-sell-stock/01_approach_1.py) |
 | LeetCode | [125. Valid Palindrome](./leetcode/easy/0125-valid-palindrome/) | Easy | `Two Pointers` `String` | `Python 3` | 1 | — | [`01_approach_1.py`](./leetcode/easy/0125-valid-palindrome/01_approach_1.py) |
 | LeetCode | [136. Single Number](./leetcode/easy/0136-single-number/) | Easy | `Array` `Bit Manipulation` | `Python 3` | 1 | `O(n)` / `O(1)` | [`01_hash_map.py`](./leetcode/easy/0136-single-number/01_hash_map.py) |

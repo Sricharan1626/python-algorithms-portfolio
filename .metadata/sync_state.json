@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T18:57:57.196Z",
+  "updatedAt": "2026-12-16T19:02:31.560Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -981,6 +981,44 @@
           "codeHash": "ecc3b11da38fc7840d701e9f0bc658aa43f5028aa6cfb9dfc310b5caab0c1dd1",
           "notes": "",
           "syncedAt": "2026-12-16T18:57:57.196Z"
+        }
+      ]
+    },
+    "leetcode:search-insert-position": {
+      "key": "leetcode:search-insert-position",
+      "platform": "leetcode",
+      "id": "35",
+      "paddedId": "0035",
+      "slug": "search-insert-position",
+      "title": "Search Insert Position",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "url": "https://leetcode.com/problems/search-insert-position/",
+      "folderPath": "leetcode/easy/0035-search-insert-position",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_binary_search.c",
+          "language": "C",
+          "ext": ".c",
+          "approach": "Binary Search",
+          "timeComplexity": "O(log n)",
+          "spaceComplexity": "O(1)",
+          "runtime": "0 ms",
+          "runtimePercentile": 100,
+          "memory": "8.9 MB",
+          "memoryPercentile": 13.670200000000005,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2218676567",
+          "codeHash": "8fc5a7494679edaddb37608c0e78d362e95f7268d3b8f9d506770d5759a993eb",
+          "notes": "",
+          "syncedAt": "2026-12-16T19:02:31.560Z"
         }
       ]
     }
