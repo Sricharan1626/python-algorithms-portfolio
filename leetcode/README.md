@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-![Solved: 25](https://img.shields.io/badge/Solved-25-ffa116?style=flat-square) ![Approaches: 27](https://img.shields.io/badge/Approaches-27-0ea5e9?style=flat-square) ![Python 3: 25](https://img.shields.io/badge/Python%203-25-3776ab?style=flat-square) ![C: 2](https://img.shields.io/badge/C-2-555555?style=flat-square) ![Easy: 21](https://img.shields.io/badge/Easy-21-22c55e?style=flat-square) ![Medium: 4](https://img.shields.io/badge/Medium-4-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
+![Solved: 26](https://img.shields.io/badge/Solved-26-ffa116?style=flat-square) ![Approaches: 28](https://img.shields.io/badge/Approaches-28-0ea5e9?style=flat-square) ![Python 3: 26](https://img.shields.io/badge/Python%203-26-3776ab?style=flat-square) ![C: 2](https://img.shields.io/badge/C-2-555555?style=flat-square) ![Easy: 22](https://img.shields.io/badge/Easy-22-22c55e?style=flat-square) ![Medium: 4](https://img.shields.io/badge/Medium-4-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
 
 [← Back to Portfolio Dashboard](../README.md)
 
@@ -26,6 +26,7 @@
 | 643 | [Maximum Average Subarray I](./easy/0643-maximum-average-subarray-i/) | Easy | `Array` `Sliding Window` | `Python 3` | 1 | `O(n)` / `O(1)` | [`01_sliding_window.py`](./easy/0643-maximum-average-subarray-i/01_sliding_window.py) |
 | 682 | [Baseball Game](./easy/0682-baseball-game/) | Easy | `Array` `Stack` `Simulation` | `Python 3` | 1 | `O(n)` / `O(1)` | [`01_stacks.py`](./easy/0682-baseball-game/01_stacks.py) |
 | 704 | [Binary Search](./easy/0704-binary-search/) | Easy | `Array` `Binary Search` | `C` | 1 | `O(n)` / `O(1)` | [`01_binary_search.c`](./easy/0704-binary-search/01_binary_search.c) |
+| 876 | [Middle of the Linked List](./easy/0876-middle-of-the-linked-list/) | Easy | `Linked List` `Two Pointers` | `Python 3` | 1 | `O(n)` / `O(n)` | [`01_ietrations.py`](./easy/0876-middle-of-the-linked-list/01_ietrations.py) |
 | 977 | [Squares of a Sorted Array](./easy/0977-squares-of-a-sorted-array/) | Easy | `Array` `Two Pointers` `Sorting` | `Python 3` | 1 | `O(n)` / `O(1)` | [`01_array.py`](./easy/0977-squares-of-a-sorted-array/01_array.py) |
 | 1047 | [Remove All Adjacent Duplicates In String](./easy/1047-remove-all-adjacent-duplicates-in-string/) | Easy | `String` `Stack` | `Python 3` | 1 | `O(n)` / `O(n)` | [`01_stacks.py`](./easy/1047-remove-all-adjacent-duplicates-in-string/01_stacks.py) |
 | 1470 | [Shuffle the Array](./easy/1470-shuffle-the-array/) | Easy | `Array` | `Python 3` | 1 | `O(n)` / `O(1)` | [`01_approach_1.py`](./easy/1470-shuffle-the-array/01_approach_1.py) |

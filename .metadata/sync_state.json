@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T03:46:43.190Z",
+  "updatedAt": "2026-12-20T07:42:03.680Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -1059,6 +1059,44 @@
           "codeHash": "f37b411cccacd3b50917bec9a27fb0eebf4f2d8a124dac0a29ba85fcef1099dd",
           "notes": "",
           "syncedAt": "2026-12-20T03:46:43.190Z"
+        }
+      ]
+    },
+    "leetcode:middle-of-the-linked-list": {
+      "key": "leetcode:middle-of-the-linked-list",
+      "platform": "leetcode",
+      "id": "876",
+      "paddedId": "0876",
+      "slug": "middle-of-the-linked-list",
+      "title": "Middle of the Linked List",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+      "folderPath": "leetcode/easy/0876-middle-of-the-linked-list",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_ietrations.py",
+          "language": "Python 3",
+          "ext": ".py",
+          "approach": "Ietrations",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(n)",
+          "runtime": "0 ms",
+          "runtimePercentile": 100,
+          "memory": "19.3 MB",
+          "memoryPercentile": 22.84300000000001,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2221045875",
+          "codeHash": "0b43bf810cb9e28f8207d1b9d67bb433dcb6f8fd32bbd6eb213e1a33ffe90170",
+          "notes": "",
+          "syncedAt": "2026-12-20T07:42:03.680Z"
         }
       ]
     }
