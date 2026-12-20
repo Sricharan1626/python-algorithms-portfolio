@@ -9,7 +9,7 @@
 
 | # | Approach | Lang | Time | Space | Runtime | Memory | Code |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| 1 | **Approach 1** | `Python 3` | `O(n)` | `O(n)` | 55 ms (64.6%) | 23.1 MB (5.7%) | [`01_approach_1.py`](./01_approach_1.py) |
+| 1 | **Two Pointers** | `Python 3` | `O(n)` | `O(1)` | 55 ms (64.6%) | 23.1 MB (5.7%) | [`01_approach_1.py`](./01_approach_1.py) |
 
 ## Problem Statement
 

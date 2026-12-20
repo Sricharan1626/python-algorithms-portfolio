@@ -40,7 +40,7 @@ Structured collection of **Python 3** and **C** solutions across **LeetCode** an
 
 | Date | Platform | Problem | Difficulty | Lang | Approach | Complexity | Solution |
 | :---: | :---: | :--- | :---: | :---: | :--- | :---: | :--- |
-| 2026-12-20 | LeetCode | [141. Linked List Cycle](./leetcode/easy/0141-linked-list-cycle/) | Easy | `Python 3` | Approach 1 | `O(n)` / `O(n)` | [`01_approach_1.py`](./leetcode/easy/0141-linked-list-cycle/01_approach_1.py) |
+| 2026-12-20 | LeetCode | [141. Linked List Cycle](./leetcode/easy/0141-linked-list-cycle/) | Easy | `Python 3` | Two Pointers | `O(n)` / `O(1)` | [`01_approach_1.py`](./leetcode/easy/0141-linked-list-cycle/01_approach_1.py) |
 | 2026-12-16 | LeetCode | [35. Search Insert Position](./leetcode/easy/0035-search-insert-position/) | Easy | `C` | Binary Search | `O(log n)` / `O(1)` | [`01_binary_search.c`](./leetcode/easy/0035-search-insert-position/01_binary_search.c) |
 | 2026-12-16 | LeetCode | [704. Binary Search](./leetcode/easy/0704-binary-search/) | Easy | `C` | Binary Search | `O(n)` / `O(1)` | [`01_binary_search.c`](./leetcode/easy/0704-binary-search/01_binary_search.c) |
 | 2026-12-14 | LeetCode | [155. Min Stack](./leetcode/medium/0155-min-stack/) | Medium | `Python 3` | Stacks | `O(1)` / `O(n)` | [`01_stacks.py`](./leetcode/medium/0155-min-stack/01_stacks.py) |
@@ -63,7 +63,7 @@ Structured collection of **Python 3** and **C** solutions across **LeetCode** an
 | LeetCode | [121. Best Time to Buy and Sell Stock](./leetcode/easy/0121-best-time-to-buy-and-sell-stock/) | Easy | `Array` `Dynamic Programming` | `Python 3` | 1 | — | [`01_approach_1.py`](./leetcode/easy/0121-best-time-to-buy-and-sell-stock/01_approach_1.py) |
 | LeetCode | [125. Valid Palindrome](./leetcode/easy/0125-valid-palindrome/) | Easy | `Two Pointers` `String` | `Python 3` | 1 | — | [`01_approach_1.py`](./leetcode/easy/0125-valid-palindrome/01_approach_1.py) |
 | LeetCode | [136. Single Number](./leetcode/easy/0136-single-number/) | Easy | `Array` `Bit Manipulation` | `Python 3` | 1 | `O(n)` / `O(1)` | [`01_hash_map.py`](./leetcode/easy/0136-single-number/01_hash_map.py) |
-| LeetCode | [141. Linked List Cycle](./leetcode/easy/0141-linked-list-cycle/) | Easy | `Hash Table` `Linked List` `Two Pointers` | `Python 3` | 1 | `O(n)` / `O(n)` | [`01_approach_1.py`](./leetcode/easy/0141-linked-list-cycle/01_approach_1.py) |
+| LeetCode | [141. Linked List Cycle](./leetcode/easy/0141-linked-list-cycle/) | Easy | `Hash Table` `Linked List` `Two Pointers` | `Python 3` | 1 | `O(n)` / `O(1)` | [`01_approach_1.py`](./leetcode/easy/0141-linked-list-cycle/01_approach_1.py) |
 | LeetCode | [155. Min Stack](./leetcode/medium/0155-min-stack/) | Medium | `Stack` `Design` | `Python 3` | 1 | `O(1)` / `O(n)` | [`01_stacks.py`](./leetcode/medium/0155-min-stack/01_stacks.py) |
 | LeetCode | [167. Two Sum II - Input Array Is Sorted](./leetcode/medium/0167-two-sum-ii-input-array-is-sorted/) | Medium | `Array` `Two Pointers` `Binary Search` | `Python 3` | 1 | `O(1)` | [`01_two_pointers.py`](./leetcode/medium/0167-two-sum-ii-input-array-is-sorted/01_two_pointers.py) |
 | LeetCode | [169. Majority Element](./leetcode/easy/0169-majority-element/) | Easy | `Array` `Hash Table` `Divide and Conquer` | `Python 3` | 1 | `O(1)` / `O(1)` | [`01_hash_map.py`](./leetcode/easy/0169-majority-element/01_hash_map.py) |

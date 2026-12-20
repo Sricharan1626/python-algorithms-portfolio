@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T03:36:52.720Z",
+  "updatedAt": "2026-12-20T03:46:43.190Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -1046,9 +1046,9 @@
           "fileName": "01_approach_1.py",
           "language": "Python 3",
           "ext": ".py",
-          "approach": "Approach 1",
+          "approach": "Two Pointers",
           "timeComplexity": "O(n)",
-          "spaceComplexity": "O(n)",
+          "spaceComplexity": "O(1)",
           "runtime": "55 ms",
           "runtimePercentile": 64.6148,
           "memory": "23.1 MB",
@@ -1058,7 +1058,7 @@
           "submissionId": "2220919731",
           "codeHash": "f37b411cccacd3b50917bec9a27fb0eebf4f2d8a124dac0a29ba85fcef1099dd",
           "notes": "",
-          "syncedAt": "2026-12-20T03:36:52.720Z"
+          "syncedAt": "2026-12-20T03:46:43.190Z"
         }
       ]
     }

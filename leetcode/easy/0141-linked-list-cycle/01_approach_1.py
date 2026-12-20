@@ -5,9 +5,9 @@ Link       : https://leetcode.com/problems/linked-list-cycle/
 Language   : Python3
 Difficulty : Easy
 Topics     : Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm
-Approach   : Approach 1
+Approach   : Two Pointers
 Time       : O(n)
-Space      : O(n)
+Space      : O(1)
 Runtime    : 55 ms (Beats 64.61%)
 Memory     : 23.1 MB (Beats 5.74%)
 Submission : #2220919731 (2026-12-20)
