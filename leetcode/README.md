@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-![Solved: 24](https://img.shields.io/badge/Solved-24-ffa116?style=flat-square) ![Approaches: 26](https://img.shields.io/badge/Approaches-26-0ea5e9?style=flat-square) ![Python 3: 24](https://img.shields.io/badge/Python%203-24-3776ab?style=flat-square) ![C: 2](https://img.shields.io/badge/C-2-555555?style=flat-square) ![Easy: 20](https://img.shields.io/badge/Easy-20-22c55e?style=flat-square) ![Medium: 4](https://img.shields.io/badge/Medium-4-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
+![Solved: 25](https://img.shields.io/badge/Solved-25-ffa116?style=flat-square) ![Approaches: 27](https://img.shields.io/badge/Approaches-27-0ea5e9?style=flat-square) ![Python 3: 25](https://img.shields.io/badge/Python%203-25-3776ab?style=flat-square) ![C: 2](https://img.shields.io/badge/C-2-555555?style=flat-square) ![Easy: 21](https://img.shields.io/badge/Easy-21-22c55e?style=flat-square) ![Medium: 4](https://img.shields.io/badge/Medium-4-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
 
 [← Back to Portfolio Dashboard](../README.md)
 
@@ -13,6 +13,7 @@
 | 121 | [Best Time to Buy and Sell Stock](./easy/0121-best-time-to-buy-and-sell-stock/) | Easy | `Array` `Dynamic Programming` | `Python 3` | 1 | — | [`01_approach_1.py`](./easy/0121-best-time-to-buy-and-sell-stock/01_approach_1.py) |
 | 125 | [Valid Palindrome](./easy/0125-valid-palindrome/) | Easy | `Two Pointers` `String` | `Python 3` | 1 | — | [`01_approach_1.py`](./easy/0125-valid-palindrome/01_approach_1.py) |
 | 136 | [Single Number](./easy/0136-single-number/) | Easy | `Array` `Bit Manipulation` | `Python 3` | 1 | `O(n)` / `O(1)` | [`01_hash_map.py`](./easy/0136-single-number/01_hash_map.py) |
+| 141 | [Linked List Cycle](./easy/0141-linked-list-cycle/) | Easy | `Hash Table` `Linked List` `Two Pointers` | `Python 3` | 1 | `O(n)` / `O(n)` | [`01_approach_1.py`](./easy/0141-linked-list-cycle/01_approach_1.py) |
 | 155 | [Min Stack](./medium/0155-min-stack/) | Medium | `Stack` `Design` | `Python 3` | 1 | `O(1)` / `O(n)` | [`01_stacks.py`](./medium/0155-min-stack/01_stacks.py) |
 | 167 | [Two Sum II - Input Array Is Sorted](./medium/0167-two-sum-ii-input-array-is-sorted/) | Medium | `Array` `Two Pointers` `Binary Search` | `Python 3` | 1 | `O(1)` | [`01_two_pointers.py`](./medium/0167-two-sum-ii-input-array-is-sorted/01_two_pointers.py) |
 | 169 | [Majority Element](./easy/0169-majority-element/) | Easy | `Array` `Hash Table` `Divide and Conquer` | `Python 3` | 1 | `O(1)` / `O(1)` | [`01_hash_map.py`](./easy/0169-majority-element/01_hash_map.py) |

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T19:02:31.560Z",
+  "updatedAt": "2026-12-20T03:36:52.720Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -1019,6 +1019,46 @@
           "codeHash": "8fc5a7494679edaddb37608c0e78d362e95f7268d3b8f9d506770d5759a993eb",
           "notes": "",
           "syncedAt": "2026-12-16T19:02:31.560Z"
+        }
+      ]
+    },
+    "leetcode:linked-list-cycle": {
+      "key": "leetcode:linked-list-cycle",
+      "platform": "leetcode",
+      "id": "141",
+      "paddedId": "0141",
+      "slug": "linked-list-cycle",
+      "title": "Linked List Cycle",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "url": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "leetcode/easy/0141-linked-list-cycle",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_approach_1.py",
+          "language": "Python 3",
+          "ext": ".py",
+          "approach": "Approach 1",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(n)",
+          "runtime": "55 ms",
+          "runtimePercentile": 64.6148,
+          "memory": "23.1 MB",
+          "memoryPercentile": 5.743899999999954,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2220919731",
+          "codeHash": "f37b411cccacd3b50917bec9a27fb0eebf4f2d8a124dac0a29ba85fcef1099dd",
+          "notes": "",
+          "syncedAt": "2026-12-20T03:36:52.720Z"
         }
       ]
     }
