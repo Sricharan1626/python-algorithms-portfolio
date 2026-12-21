@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-![Solved: 26](https://img.shields.io/badge/Solved-26-ffa116?style=flat-square) ![Approaches: 28](https://img.shields.io/badge/Approaches-28-0ea5e9?style=flat-square) ![Python 3: 26](https://img.shields.io/badge/Python%203-26-3776ab?style=flat-square) ![C: 2](https://img.shields.io/badge/C-2-555555?style=flat-square) ![Easy: 22](https://img.shields.io/badge/Easy-22-22c55e?style=flat-square) ![Medium: 4](https://img.shields.io/badge/Medium-4-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
+![Solved: 27](https://img.shields.io/badge/Solved-27-ffa116?style=flat-square) ![Approaches: 29](https://img.shields.io/badge/Approaches-29-0ea5e9?style=flat-square) ![Python 3: 27](https://img.shields.io/badge/Python%203-27-3776ab?style=flat-square) ![C: 2](https://img.shields.io/badge/C-2-555555?style=flat-square) ![Easy: 23](https://img.shields.io/badge/Easy-23-22c55e?style=flat-square) ![Medium: 4](https://img.shields.io/badge/Medium-4-f59e0b?style=flat-square) ![Hard: 0](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square)
 
 [← Back to Portfolio Dashboard](../README.md)
 
@@ -18,6 +18,7 @@
 | 167 | [Two Sum II - Input Array Is Sorted](./medium/0167-two-sum-ii-input-array-is-sorted/) | Medium | `Array` `Two Pointers` `Binary Search` | `Python 3` | 1 | `O(1)` | [`01_two_pointers.py`](./medium/0167-two-sum-ii-input-array-is-sorted/01_two_pointers.py) |
 | 169 | [Majority Element](./easy/0169-majority-element/) | Easy | `Array` `Hash Table` `Divide and Conquer` | `Python 3` | 1 | `O(1)` / `O(1)` | [`01_hash_map.py`](./easy/0169-majority-element/01_hash_map.py) |
 | 217 | [Contains Duplicate](./easy/0217-contains-duplicate/) | Easy | `Array` `Hash Table` `Sorting` | `Python 3` | 2 | `O(1)` / `O(1)` | [`02_union_find.py`](./easy/0217-contains-duplicate/02_union_find.py) |
+| 234 | [Palindrome Linked List](./easy/0234-palindrome-linked-list/) | Easy | `Linked List` `Two Pointers` `Stack` | `Python 3` | 1 | `O(n)` / `O(n)` | [`01_list.py`](./easy/0234-palindrome-linked-list/01_list.py) |
 | 242 | [Valid Anagram](./easy/0242-valid-anagram/) | Easy | `Hash Table` `String` `Sorting` | `Python 3` | 1 | — | [`01_approach_1.py`](./easy/0242-valid-anagram/01_approach_1.py) |
 | 344 | [Reverse String](./easy/0344-reverse-string/) | Easy | `Two Pointers` `String` | `Python 3` | 1 | `O(n)` / `O(1)` | [`01_two_pointers.py`](./easy/0344-reverse-string/01_two_pointers.py) |
 | 349 | [Intersection of Two Arrays](./easy/0349-intersection-of-two-arrays/) | Easy | `Array` `Hash Table` `Two Pointers` | `Python 3` | 2 | `O(1)` / `O(1)` | [`02_hash_map.py`](./easy/0349-intersection-of-two-arrays/02_hash_map.py) |

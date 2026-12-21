@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T07:42:03.680Z",
+  "updatedAt": "2026-12-21T11:13:49.281Z",
   "problems": {
     "leetcode:running-sum-of-1d-array": {
       "key": "leetcode:running-sum-of-1d-array",
@@ -1097,6 +1097,46 @@
           "codeHash": "0b43bf810cb9e28f8207d1b9d67bb433dcb6f8fd32bbd6eb213e1a33ffe90170",
           "notes": "",
           "syncedAt": "2026-12-20T07:42:03.680Z"
+        }
+      ]
+    },
+    "leetcode:palindrome-linked-list": {
+      "key": "leetcode:palindrome-linked-list",
+      "platform": "leetcode",
+      "id": "234",
+      "paddedId": "0234",
+      "slug": "palindrome-linked-list",
+      "title": "Palindrome Linked List",
+      "difficulty": "Easy",
+      "track": "",
+      "trackSlug": "",
+      "topics": [
+        "Linked List",
+        "Two Pointers",
+        "Stack",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/palindrome-linked-list/",
+      "folderPath": "leetcode/easy/0234-palindrome-linked-list",
+      "approaches": [
+        {
+          "index": 1,
+          "fileName": "01_list.py",
+          "language": "Python 3",
+          "ext": ".py",
+          "approach": "list",
+          "timeComplexity": "O(n)",
+          "spaceComplexity": "O(n)",
+          "runtime": "16 ms",
+          "runtimePercentile": 98.6282,
+          "memory": "53.7 MB",
+          "memoryPercentile": 7.122599999999985,
+          "score": "",
+          "testCases": "",
+          "submissionId": "2221803246",
+          "codeHash": "119c024e3569890858d255c3375a3befd9ac5e4bbeb985dafc8cde0a1387d0fc",
+          "notes": "",
+          "syncedAt": "2026-12-21T11:13:49.281Z"
         }
       ]
     }
